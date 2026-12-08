@@ -1,0 +1,35 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "yangra-scheduling/booking-calendar",
+	"version": "1.0.0",
+	"title": "Yangra Booking Calendar",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "Let visitors pick a time and book it.",
+	"keywords": [ "booking", "appointment", "schedule", "calendar" ],
+	"textdomain": "yangra-scheduling",
+	"attributes": {
+		"calendar": {
+			"type": "integer",
+			"default": 0
+		},
+		"firstDay": {
+			"type": "integer",
+			"default": -1
+		},
+		"accentColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "yangra-scheduling-booking"
+}

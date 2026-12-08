@@ -1,0 +1,480 @@
+// Booking widget. Inherits the theme's font. Colors and shapes come from public
+// custom properties a theme can set on .yangra-booking or any ancestor (body,
+// a column, :root):
+//   --yangra-booking-accent       Available days, times, buttons. #2563eb
+//   --yangra-booking-accent-text  Text on the accent color. #fff
+//   --yangra-booking-muted        Secondary text, unavailable days. #6b7280
+//   --yangra-booking-border       Field and outline borders. #d1d5db
+//   --yangra-booking-error        Errors. #b91c1c
+//   --yangra-booking-radius       Corner radius. 6px
+//   --yangra-booking-gap          Spacing between parts. 1rem
+// The rules below read private copies, so the defaults never shadow a value
+// set on an ancestor. Keep this list in step with readme.txt.
+
+.yangra-booking {
+	--_accent: var(--yangra-booking-accent, #2563eb);
+	--_accent-text: var(--yangra-booking-accent-text, #fff);
+	--_muted: var(--yangra-booking-muted, #6b7280);
+	--_border: var(--yangra-booking-border, #d1d5db);
+	--_error: var(--yangra-booking-error, #b91c1c);
+	--_radius: var(--yangra-booking-radius, 6px);
+	--_gap: var(--yangra-booking-gap, 1rem);
+
+	font: inherit;
+	color: inherit;
+	max-width: 48rem;
+
+	button,
+	input,
+	select {
+		font: inherit;
+	}
+
+	button {
+		cursor: pointer;
+		border-radius: var(--_radius);
+
+		&:disabled {
+			cursor: default;
+		}
+
+		&:focus-visible {
+			outline: 2px solid var(--_accent);
+			outline-offset: 2px;
+		}
+	}
+}
+
+.yangra-booking__title {
+	margin: 0 0 0.25em;
+}
+
+.yangra-booking__description {
+	margin: 0 0 var(--_gap);
+}
+
+.yangra-booking__status:empty {
+	display: none;
+}
+
+.yangra-booking__pick {
+	display: flex;
+	flex-wrap: wrap;
+	gap: calc(var(--_gap) * 2);
+}
+
+.yangra-booking__calendar {
+	flex: 1 1 18rem;
+}
+
+.yangra-booking__times {
+	flex: 1 1 12rem;
+}
+
+.yangra-booking__month {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 0.5em;
+}
+
+.yangra-booking__month-name {
+	font-weight: 600;
+}
+
+.yangra-booking__nav {
+	border: 1px solid var(--_border);
+	background: transparent;
+	color: inherit;
+	width: 2.25em;
+	height: 2.25em;
+	line-height: 1;
+
+	&:disabled {
+		opacity: 0.4;
+	}
+}
+
+.yangra-booking__grid {
+	width: 100%;
+	border-collapse: collapse;
+	table-layout: fixed;
+	margin: 0;
+
+	th,
+	td {
+		border: 0;
+		padding: 2px;
+		text-align: center;
+	}
+
+	th {
+		font-size: 0.8em;
+		font-weight: 400;
+		color: var(--_muted);
+	}
+}
+
+.yangra-booking__day {
+	width: 100%;
+	aspect-ratio: 1;
+	max-height: 2.75em;
+	border: 0;
+	background: transparent;
+	color: var(--_muted);
+	padding: 0;
+
+	// Text in the theme's color, not the accent: any accent, light or dark, stays
+	// readable. The accent marks availability through the background.
+	&--available {
+		color: inherit;
+		background: color-mix(in srgb, var(--_accent) 18%, transparent);
+		font-weight: 600;
+	}
+
+	&--selected {
+		color: var(--_accent-text);
+		background: var(--_accent);
+	}
+
+	&[aria-disabled="true"] {
+		cursor: default;
+	}
+
+	&[aria-current="date"] {
+		text-decoration: underline;
+		text-underline-offset: 0.2em;
+	}
+}
+
+.yangra-booking__times-heading {
+	font-weight: 600;
+	margin: 0 0 0.5em;
+}
+
+.yangra-booking__time-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(6rem, 1fr));
+	gap: 0.5em;
+}
+
+.yangra-booking__time {
+	width: 100%;
+	padding: 0.5em;
+	border: 1px solid var(--_accent);
+	background: color-mix(in srgb, var(--_accent) 8%, transparent);
+	color: inherit;
+	font-weight: 600;
+
+	&:hover {
+		background: var(--_accent);
+		color: var(--_accent-text);
+	}
+}
+
+// A month with no times, and the button to the first later one.
+.yangra-booking__empty p {
+	margin: 0 0 0.5em;
+}
+
+.yangra-booking__jump {
+	padding: 0.5em 1.25em;
+	border: 1px solid var(--_accent);
+	background: color-mix(in srgb, var(--_accent) 8%, transparent);
+	color: inherit;
+	font-weight: 600;
+
+	&:hover {
+		background: var(--_accent);
+		color: var(--_accent-text);
+	}
+}
+
+.yangra-booking__seats {
+	display: block;
+	font-size: 0.8em;
+	font-weight: 400;
+}
+
+.yangra-booking__timezone {
+	font-size: 0.85em;
+	color: var(--_muted);
+
+	// Under the calendar and the times, across the whole widget.
+	.yangra-booking__pick > & {
+		flex: 1 1 100%;
+		margin: 0;
+	}
+}
+
+.yangra-booking__timezone-select {
+	max-width: 100%;
+	color: inherit;
+	border: 1px solid var(--_border);
+	border-radius: var(--_radius);
+	padding: 0.25em 0.5em;
+
+	&:focus-visible {
+		outline: 2px solid var(--_accent);
+		outline-offset: 2px;
+	}
+}
+
+.yangra-booking__summary {
+	font-weight: 600;
+}
+
+.yangra-booking__field {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25em;
+	max-width: 24rem;
+
+	input:not([type="checkbox"], [type="radio"]),
+	select,
+	textarea {
+		padding: 0.5em;
+		border: 1px solid var(--_border);
+		border-radius: var(--_radius);
+		font: inherit;
+
+		&[aria-invalid="true"] {
+			border-color: var(--_error);
+		}
+	}
+
+	textarea {
+		resize: vertical;
+	}
+}
+
+// Radio buttons for a custom field, under their legend.
+.yangra-booking__choices {
+	margin: 0 0 1em;
+	padding: 0;
+	border: 0;
+	min-width: 0;
+
+	legend {
+		padding: 0;
+		margin-bottom: 0.25em;
+	}
+}
+
+.yangra-booking__field input[readonly] {
+	background: color-mix(in srgb, currentcolor 6%, transparent);
+}
+
+.yangra-booking__hint {
+	font-size: 0.9em;
+	opacity: 0.75;
+}
+
+.yangra-booking__login-prompt {
+	margin-bottom: var(--_gap);
+
+	p {
+		margin: 0 0 0.5em;
+	}
+}
+
+.yangra-booking__login {
+	display: inline-block;
+	padding: 0.5em 1em;
+	border-radius: var(--_radius);
+	color: var(--_accent-text);
+	background: var(--_accent);
+	text-decoration: none;
+
+	&:focus-visible {
+		outline: 2px solid var(--_accent);
+		outline-offset: 2px;
+	}
+}
+
+.yangra-booking__optional {
+	font-weight: 400;
+	opacity: 0.75;
+}
+
+.yangra-booking__check {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.5em;
+
+	input {
+		margin: 0.2em 0 0;
+		flex: none;
+		width: 1.1em;
+		height: 1.1em;
+		accent-color: var(--_accent);
+
+		&[aria-invalid="true"] {
+			outline: 2px solid var(--_error);
+			outline-offset: 2px;
+		}
+	}
+
+	a {
+		color: var(--_accent);
+	}
+}
+
+// Off-screen rather than display: none, which some bots look for.
+.yangra-booking__hp {
+	position: absolute;
+	left: -10000px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.yangra-booking__captcha {
+	margin: var(--_gap) 0 0;
+}
+
+.yangra-booking__captcha-error {
+	margin: 0.25em 0 0;
+}
+
+.yangra-booking__sr {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+.yangra-booking__error {
+	color: var(--_error);
+	font-size: 0.9em;
+}
+
+.yangra-booking__gone {
+	padding: 0.75em 1em;
+	border:
+		1px solid
+		color-mix(in srgb, var(--_error) 35%, transparent);
+	border-radius: var(--_radius);
+	background: color-mix(in srgb, var(--_error) 6%, transparent);
+	margin-bottom: var(--_gap);
+
+	p {
+		margin: 0 0 0.5em;
+	}
+}
+
+.yangra-booking__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5em;
+}
+
+.yangra-booking__submit,
+.yangra-booking__another,
+.yangra-booking__done button {
+	padding: 0.5em 1.25em;
+	border: 1px solid var(--_accent);
+	background: var(--_accent);
+	color: var(--_accent-text);
+
+	&:disabled,
+	&[aria-disabled="true"] {
+		opacity: 0.5;
+		cursor: default;
+	}
+}
+
+.yangra-booking__back {
+	padding: 0.5em 1.25em;
+	border: 1px solid var(--_border);
+	background: transparent;
+	color: inherit;
+}
+
+.yangra-booking__done-heading {
+	font-size: 1.25em;
+	font-weight: 600;
+}
+
+// The owner's after-booking message: plain text, their line breaks
+// kept, long addresses wrapped.
+.yangra-booking__message {
+	white-space: pre-line;
+	overflow-wrap: anywhere;
+}
+
+.yangra-booking__message a,
+.yangra-booking__next a {
+
+	&:focus-visible {
+		outline: 2px solid var(--_accent);
+		outline-offset: 2px;
+	}
+}
+
+.yangra-booking__next a {
+	font-weight: 600;
+}
+
+// Text for screen readers only, such as "(opens in a new tab)".
+.yangra-booking__sr {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+
+// "Add to your calendar", on the success screen and the manage page:
+// quieter than the main action.
+.yangra-booking__add-to-calendar {
+	margin: 0 0 var(--_gap);
+}
+
+.yangra-booking__add-heading {
+	margin: 0 0 0.5em;
+}
+
+.yangra-booking__add-list {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5em 1.25em;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+
+	a:focus-visible {
+		outline: 2px solid var(--_accent);
+		outline-offset: 2px;
+	}
+}
+
+.yangra-booking__add-to-calendar .yangra-booking__add-ics {
+	padding: 0.4em 1em;
+	border: 1px solid var(--_border);
+	border-radius: var(--_radius);
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	cursor: pointer;
+
+	&[aria-disabled="true"] {
+		opacity: 0.5;
+		cursor: default;
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--_accent);
+		outline-offset: 2px;
+	}
+}

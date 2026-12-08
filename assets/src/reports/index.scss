@@ -1,0 +1,175 @@
+// Reports admin screen.
+// Same visual language as the Bookings screen:
+// WordPress admin colors and @wordpress/components defaults.
+
+@use "../bookings/status";
+
+$muted: #646970;
+$border: #dcdcde;
+$up: #00a32a;
+$down: #d63638;
+
+.yangra-report-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	align-items: flex-end;
+	margin: 16px 0 0;
+
+	&__range {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+		align-items: flex-end;
+	}
+}
+
+.yangra-report-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 16px 0 4px;
+}
+
+.yangra-report-title {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin: 20px 0 4px;
+
+	&__current {
+		padding: 2px 8px;
+		border-radius: 2px;
+		background: var(--wp-admin-theme-color, #2271b1);
+		color: #fff;
+		font-size: 12px;
+		font-weight: 500;
+	}
+}
+
+.yangra-report {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 16px;
+	max-width: 960px;
+	margin: 16px 0 24px;
+
+	&__card {
+		padding: 16px 20px;
+		border: 1px solid $border;
+		background: #fff;
+
+		h3 {
+			margin: 0 0 12px;
+			font-size: 14px;
+		}
+	}
+
+	&__figures {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 24px;
+		margin: 0;
+	}
+
+	&__figure {
+
+		dt {
+			color: $muted;
+		}
+
+		dd {
+			margin: 2px 0 0;
+			font-size: 28px;
+			font-weight: 600;
+			line-height: 1.2;
+		}
+	}
+
+	&__note {
+		margin: 12px 0 0;
+		color: $muted;
+	}
+
+	&__coming-up {
+		max-width: 960px;
+
+		h3 {
+			font-size: 14px;
+		}
+	}
+
+	&__period {
+		color: $muted;
+		font-weight: 400;
+	}
+
+	&__table td {
+		vertical-align: middle;
+	}
+
+	&__more {
+		margin: 8px 0;
+	}
+
+	&__empty {
+		margin-top: 12px;
+		font-size: 14px;
+	}
+}
+
+// The details: changes, who cancelled, busiest times, by calendar.
+.yangra-report__card--wide {
+	grid-column: 1 / -1;
+}
+
+.yangra-report__card h4 {
+	margin: 12px 0 4px;
+	color: $muted;
+	font-size: 13px;
+	font-weight: 400;
+}
+
+.yangra-report-trends {
+	border-collapse: collapse;
+
+	th,
+	td {
+		padding: 6px 16px 6px 0;
+		text-align: left;
+	}
+
+	thead th {
+		color: $muted;
+		font-weight: 400;
+	}
+
+	tbody tr + tr {
+		border-top: 1px solid $border;
+	}
+}
+
+.yangra-report-trend {
+
+	&--up {
+		color: $up;
+	}
+
+	&--down {
+		color: $down;
+	}
+
+	&--same {
+		color: $muted;
+	}
+}
+
+.yangra-report__reasons,
+.yangra-report__busiest {
+	margin: 0 0 0 20px;
+}
+
+.yangra-report__reasons {
+	list-style: disc;
+}

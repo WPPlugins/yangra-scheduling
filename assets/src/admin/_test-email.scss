@@ -1,0 +1,25 @@
+// "Send test email": the address field with its button beside it,
+// wrapping under it on narrow screens.
+.yangra-test-email {
+	max-width: 600px;
+
+	&__row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: flex-start;
+		gap: 8px 12px;
+
+		.components-base-control {
+			flex: 1 1 260px;
+		}
+
+		// Level with the input, below the label.
+		.components-button {
+			margin-top: 24px;
+		}
+	}
+
+	.components-notice {
+		margin: 12px 0 0;
+	}
+}

@@ -1,0 +1,44 @@
+// A calendar's own reminders, on the Notifications tab.
+$error: #cc1818;
+
+.yangra-reminders {
+	margin-top: 32px;
+	padding-top: 16px;
+	border-top: 1px solid #dcdcde;
+
+	h3 {
+		margin: 0;
+	}
+
+	&__list {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	&__row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: flex-start;
+		gap: 8px;
+		margin-bottom: 8px;
+
+		> .components-base-control:first-child {
+			width: 120px;
+		}
+
+		// Line the unit and button up with the number box, under its label.
+		> .components-base-control + .components-base-control,
+		> .components-button {
+			margin-top: 24px;
+		}
+
+		&.has-error .components-text-control__input {
+			border-color: $error;
+		}
+
+		&.has-error .components-base-control__help {
+			color: $error;
+		}
+	}
+}

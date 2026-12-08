@@ -1,0 +1,338 @@
+// Bookings admin screen.
+// Uses WordPress admin colors and @wordpress/components defaults.
+
+@use "status";
+
+$error: #cc1818;
+$muted: #646970;
+$border: #dcdcde;
+
+.yangra-bookings {
+
+	&__filters {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 12px;
+		align-items: flex-end;
+		margin: 16px 0 4px;
+
+		.components-base-control {
+			min-width: 150px;
+		}
+	}
+
+	&__table {
+		margin-top: 8px;
+
+		td {
+			vertical-align: top;
+		}
+	}
+
+	// The When header's sort control, styled like a core list table's sort link.
+	&__sort {
+		display: flex;
+		align-items: center;
+		padding: 0;
+		border: 0;
+		background: none;
+		color: inherit;
+		font: inherit;
+		cursor: pointer;
+
+		&:focus-visible {
+			outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+			outline-offset: 2px;
+		}
+	}
+
+	&__paging {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 12px;
+		align-items: center;
+		justify-content: flex-end;
+		margin: 8px 0;
+		color: $muted;
+	}
+
+	&__empty {
+		margin-top: 24px;
+		font-size: 14px;
+	}
+
+	// Shown while bookings are chosen: "N selected · Cancel selected · Clear".
+	&__bulk {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 12px;
+		align-items: center;
+		margin: 8px 0;
+		padding: 8px 12px;
+		border: 1px solid $border;
+		background: #fff;
+	}
+
+	&__modal-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+		margin-top: 16px;
+	}
+}
+
+// The List | Day switch, styled like core's status links.
+// Core floats .subsubsub; this one sits in the flow.
+.yangra-bookings__views {
+	float: none;
+	margin: 8px 0 0;
+}
+
+.yangra-day-nav {
+
+	&__steps {
+		display: flex;
+		gap: 8px;
+	}
+
+	// Line the checkbox up with the 40px controls beside it.
+	.components-checkbox-control {
+		display: flex;
+		align-items: center;
+		min-height: 40px;
+		margin-bottom: 0;
+	}
+}
+
+.yangra-day-title {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin: 20px 0 4px;
+
+	&__today {
+		padding: 2px 8px;
+		border-radius: 2px;
+		background: var(--wp-admin-theme-color, #2271b1);
+		color: #fff;
+		font-size: 12px;
+		font-weight: 500;
+	}
+}
+
+.yangra-day-count {
+	margin: 12px 0 8px;
+	color: $muted;
+}
+
+// The grid: an hour ruler on the left, and bookings
+// positioned absolutely in the track beside it.
+$ruler: 64px;
+
+.yangra-day {
+	position: relative;
+	max-width: 960px;
+	margin-bottom: 24px;
+	border: 1px solid $border;
+	background: #fff;
+
+	&__hours {
+		position: absolute;
+		inset: 0;
+		margin: 0;
+		list-style: none;
+
+		li {
+			position: absolute;
+			right: 0;
+			left: 0;
+			margin: 0;
+			border-top: 1px solid #f0f0f1;
+
+			&:first-child {
+				border-top: 0;
+			}
+		}
+
+		span {
+			display: block;
+			width: $ruler - 12px;
+			padding: 4px 0 0;
+			color: $muted;
+			font-size: 12px;
+			text-align: right;
+		}
+	}
+
+	&__track {
+		position: absolute;
+		top: 0;
+		right: 8px;
+		bottom: 0;
+		left: $ruler;
+		margin: 0;
+		list-style: none;
+	}
+
+	&__slot {
+		position: absolute;
+		box-sizing: border-box;
+		margin: 0;
+		padding: 1px 2px;
+	}
+
+	&__booking {
+		display: block;
+		box-sizing: border-box;
+		height: 100%;
+		overflow: hidden;
+		padding: 2px 8px;
+		border-left: 4px solid var(--wp-admin-theme-color, #2271b1);
+		border-radius: 2px;
+		background: #f0f6fc;
+		color: #1d2327;
+		font-size: 12px;
+		line-height: 1.5;
+		text-decoration: none;
+
+		&:hover {
+			background: #e5eff8;
+			color: #1d2327;
+		}
+
+		&:focus {
+			outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+			outline-offset: 1px;
+			box-shadow: none;
+		}
+
+		&--rejected,
+		&--cancelled {
+			border-left-color: #a7aaad;
+			background: #f6f7f7;
+			color: $muted;
+
+			.yangra-day__name {
+				text-decoration: line-through;
+			}
+
+			&:hover {
+				background: #f0f0f1;
+				color: $muted;
+			}
+		}
+
+		&--pending {
+			border-left-style: dashed;
+			border-left-color: #996800;
+			background: #fcf9e8;
+
+			&:hover {
+				background: #f8f1d2;
+			}
+		}
+	}
+
+	&__time {
+		color: $muted;
+	}
+
+	&__name {
+		font-weight: 600;
+	}
+
+	&__status {
+		font-style: italic;
+	}
+}
+
+.yangra-booking {
+	max-width: 760px;
+
+	h1 {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 12px;
+		align-items: center;
+
+		&:focus {
+			outline: none;
+		}
+	}
+
+	&__details th {
+		width: 160px;
+	}
+
+	&__text {
+		white-space: pre-wrap;
+	}
+
+	&__note,
+	&__actions {
+		margin-top: 24px;
+		padding-top: 8px;
+		border-top: 1px solid $border;
+	}
+
+	&__note-actions {
+		display: flex;
+		gap: 12px;
+		align-items: center;
+		margin-top: 12px;
+	}
+
+	&__error {
+		color: $error;
+	}
+
+	&__action {
+		margin-bottom: 20px;
+
+		.description {
+			margin-top: 6px;
+		}
+	}
+
+	// A row of buttons, such as Approve and Reject.
+	&__approval,
+	&__confirm {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+		align-items: center;
+
+		p {
+			flex-basis: 100%;
+			margin: 0 0 4px;
+		}
+	}
+}
+
+.yangra-add-booking {
+	max-width: 560px;
+
+	fieldset {
+		display: grid;
+		gap: 16px;
+		margin: 24px 0;
+		padding: 16px 0 0;
+		border-top: 1px solid $border;
+	}
+
+	legend {
+		padding-right: 8px;
+		font-size: 14px;
+		font-weight: 600;
+	}
+
+	&__none {
+		margin: 0;
+		color: $muted;
+	}
+
+	.has-error .components-base-control__help {
+		color: $error;
+	}
+}

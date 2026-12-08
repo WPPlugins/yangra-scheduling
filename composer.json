@@ -1,0 +1,28 @@
+{
+	"name": "yangrasoft/yangra-scheduling",
+	"description": "Yangra Scheduling lets visitors book appointments from your own WordPress site.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"homepage": "https://yangrasoft.com/yangra-scheduling",
+	"authors": [
+		{
+			"name": "Suman Bhattarai",
+			"homepage": "https://sumanbhattarai.com.np"
+		}
+	],
+	"require": {
+		"php": ">=7.4",
+		"freemius/wordpress-sdk": "^2.13",
+		"woocommerce/action-scheduler": "^4.2"
+	},
+	"autoload": {
+		"psr-4": {
+			"Yangra\\Scheduling\\": "src/"
+		}
+	},
+	"config": {
+		"platform": {
+			"php": "7.4.33"
+		}
+	}
+}

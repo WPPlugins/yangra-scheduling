@@ -1,0 +1,86 @@
+// A calendar's own email templates, at the end of the Notifications tab.
+$error: #cc1818;
+
+.yangra-email-templates {
+	max-width: 720px;
+	margin-top: 32px;
+	padding-top: 16px;
+	border-top: 1px solid #dcdcde;
+
+	h3 {
+		margin-top: 0;
+	}
+
+	h4 {
+		margin: 24px 0 8px;
+	}
+
+	.components-panel__body.has-error > .components-panel__body-title {
+		box-shadow: inset 3px 0 0 $error;
+	}
+
+	&__form {
+		display: grid;
+		gap: 16px;
+
+		.description {
+			margin: 0;
+		}
+
+		.has-error .components-text-control__input,
+		.has-error .components-textarea-control__input {
+			border-color: $error;
+		}
+
+		.has-error .components-base-control__help {
+			color: $error;
+		}
+
+		textarea {
+			font-family: Menlo, Consolas, monaco, monospace;
+		}
+	}
+
+	&__preview {
+		max-height: 240px;
+		margin: 0;
+		padding: 12px;
+		overflow: auto;
+		border: 1px solid #dcdcde;
+		background: #f6f7f7;
+		white-space: pre-wrap;
+		overflow-wrap: anywhere;
+	}
+
+	&__error {
+		color: $error;
+	}
+
+	&__placeholders {
+		margin-top: 16px;
+
+		summary {
+			cursor: pointer;
+			font-weight: 600;
+		}
+
+		dl > div {
+			display: grid;
+			grid-template-columns: minmax(180px, max-content) 1fr;
+			gap: 0 16px;
+			padding: 4px 0;
+		}
+
+		dt,
+		dd {
+			margin: 0;
+		}
+
+		@media (max-width: 600px) {
+
+			dl > div {
+				grid-template-columns: 1fr;
+			}
+		}
+	}
+}

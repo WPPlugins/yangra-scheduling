@@ -1,0 +1,4418 @@
+# Copyright (C) 2026 Suman Bhattarai
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Yangra Scheduling 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/yangra-scheduling\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-02T18:23:04+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: yangra-scheduling\n"
+
+#. Plugin Name of the plugin
+#: yangra-scheduling.php
+#: src/Admin/CalendarsPage.php:77
+#: src/Privacy/PolicyText.php:25
+msgid "Yangra Scheduling"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: yangra-scheduling.php
+msgid "https://yangrasoft.com/yangra-scheduling"
+msgstr ""
+
+#. Description of the plugin
+#: yangra-scheduling.php
+msgid "Yangra Scheduling lets visitors book appointments from your own WordPress site."
+msgstr ""
+
+#. Author of the plugin
+#: yangra-scheduling.php
+msgid "Suman Bhattarai"
+msgstr ""
+
+#. Author URI of the plugin
+#: yangra-scheduling.php
+msgid "https://sumanbhattarai.com.np"
+msgstr ""
+
+#: src/Admin/BookingsPage.php:99
+#: src/Admin/BookingsPage.php:103
+#: src/Privacy/PersonalData.php:116
+#: assets/src/bookings/screen-header.js:48
+#: build/bookings/index.js:5
+msgid "Bookings"
+msgstr ""
+
+#: src/Admin/BookingsPage.php:153
+#: src/Admin/CalendarsPage.php:157
+#: src/Admin/ReportsPage.php:127
+msgid "Loading…"
+msgstr ""
+
+#: src/Admin/BookingsPage.php:154
+msgid "The bookings screen needs JavaScript. Please enable it and reload this page."
+msgstr ""
+
+#: src/Admin/CalendarsPage.php:70
+#: assets/src/admin/calendar-list.js:40
+#: build/admin/index.js:24
+msgid "Calendars"
+msgstr ""
+
+#: src/Admin/CalendarsPage.php:158
+msgid "The calendar editor needs JavaScript. Please enable it and reload this page."
+msgstr ""
+
+#: src/Admin/CalendarsPage.php:270
+msgid "New booking"
+msgstr ""
+
+#: src/Admin/CalendarsPage.php:271
+#: src/Admin/CalendarsPage.php:275
+msgid "Booking cancelled"
+msgstr ""
+
+#: src/Admin/CalendarsPage.php:272
+#: src/Admin/CalendarsPage.php:276
+msgid "Booking rescheduled"
+msgstr ""
+
+#: src/Admin/CalendarsPage.php:273
+msgid "Booking confirmed"
+msgstr ""
+
+#: src/Admin/CalendarsPage.php:274
+msgid "Reminder"
+msgstr ""
+
+#: src/Admin/CalendarsPage.php:277
+msgid "Request received (approval)"
+msgstr ""
+
+#: src/Admin/CalendarsPage.php:278
+msgid "Request approved"
+msgstr ""
+
+#: src/Admin/CalendarsPage.php:279
+msgid "Request declined"
+msgstr ""
+
+#: src/Admin/DashboardWidget.php:78
+msgid "Today’s bookings"
+msgstr ""
+
+#: src/Admin/DashboardWidget.php:102
+msgid "No more bookings today."
+msgstr ""
+
+#. translators: %s: date and time of the next booking, such as "Tue 18 Nov, 10:00".
+#: src/Admin/DashboardWidget.php:109
+#, php-format
+msgid "Next: %s"
+msgstr ""
+
+#. translators: %s: number of bookings.
+#: src/Admin/DashboardWidget.php:127
+#, php-format
+msgid "and %s more today"
+msgid_plural "and %s more today"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/DashboardWidget.php:134
+msgid "Open day view"
+msgstr ""
+
+#. translators: PHP date format for the next booking's day in the dashboard widget, such as "Tue 18 Nov".
+#: src/Admin/DashboardWidget.php:195
+msgid "D j M"
+msgstr ""
+
+#: src/Admin/ReportsPage.php:80
+#: src/Admin/ReportsPage.php:81
+#: assets/src/reports/app.js:151
+#: build/reports/index.js:7
+msgid "Reports"
+msgstr ""
+
+#: src/Admin/ReportsPage.php:128
+msgid "The reports screen needs JavaScript. Please enable it and reload this page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:66
+#: src/Admin/SettingsPage.php:67
+#: src/Admin/SettingsPage.php:482
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:92
+msgid "Emails"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:94
+msgid "Booking emails are sent from this name and address. Each calendar chooses who gets told about new bookings on its Notifications tab."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:101
+msgid "Sender name"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:110
+msgid "Sender email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:119
+msgid "Test email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:127
+#: assets/src/admin/reminder-fields.js:79
+#: build/admin/index.js:18
+msgid "Reminders"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:129
+msgid "Visitors get one reminder email before their appointment, with their link to view or cancel it. This applies to every calendar without reminders of its own, set on its Notifications tab. A booking made less than this long before it starts gets no reminder, and a cancelled booking never does."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:136
+msgid "Reminder email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:145
+msgid "Send it"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:154
+msgid "Owner emails"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:156
+msgid "Each calendar’s report is emailed daily, weekly or monthly, as set on its Notifications tab (weekly unless changed), at 08:00 in its timezone, to its notification recipients and the site admin. While the roll-up below is on, the site admin gets the roll-up instead, unless a calendar’s “Also send to site admin” box is ticked. Reports with nothing to report are skipped."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:157
+msgid "Every day, each calendar’s bookings awaiting approval and the day’s appointments are emailed to its notification recipients, at the time set on the calendar’s Notifications tab (07:00 unless changed), in its timezone. Days with neither are skipped."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:164
+msgid "Site-wide roll-up"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:173
+msgid "Spam protection"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:175
+msgid "Every booking form already has a hidden trap for bots, rejects forms sent faster than a person could fill them in, allows at most 5 bookings an hour from one address or email, and refuses a second booking of the same time by the same email. These are always on and visitors never see them."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:176
+msgid "You can also add a CAPTCHA. It is off unless you choose a provider here and enter the keys from your own account with it. While it is on, the booking form loads the provider’s script."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:183
+msgid "CAPTCHA"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:192
+msgid "Site key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:201
+msgid "Secret key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:210
+msgid "Privacy and data"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:212
+msgid "Bookings appear in WordPress’s personal data tools under Tools → Export Personal Data and Erase Personal Data, found by the visitor’s email. Erasing anonymizes them: name, email, phone, notes and your internal note are removed, and the appointment time stays."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:219
+msgid "Data retention"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:228
+msgid "After"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:237
+msgid "Uninstall"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:253
+msgid "Keep bookings (default)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:254
+msgid "Anonymize old bookings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:255
+msgid "Delete old bookings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:263
+msgid "Checked once a day. Anonymizing keeps the appointment but removes who booked it. Deleting removes the booking entirely and cannot be undone."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:278
+msgid "days after the appointment"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:293
+msgid "Delete all data on uninstall"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:295
+msgid "When you delete the plugin, also delete every calendar, booking and setting. Leave this off to keep them for when you install it again. Deactivating never deletes anything."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:309
+msgid "Send visitors a reminder before their appointment"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:321
+#: assets/src/admin/form-tab.js:18
+#: assets/src/admin/report-fields.js:35
+#: build/admin/index.js:20
+#: build/admin/index.js:22
+msgid "Off"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:322
+#: assets/src/admin/report-fields.js:38
+#: build/admin/index.js:20
+msgid "Daily"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:323
+#: assets/src/admin/report-fields.js:42
+#: build/admin/index.js:20
+msgid "Weekly"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:324
+#: assets/src/admin/report-fields.js:46
+#: build/admin/index.js:20
+msgid "Monthly"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:334
+msgid "One report across every calendar, with a line per calendar, emailed to the site admin at 08:00 site time."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:359
+msgid "hours before the appointment"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:361
+msgid "Changes apply to bookings made from now on."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:372
+msgid "None (default)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:373
+msgid "Cloudflare Turnstile"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:374
+msgid "hCaptcha"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:382
+msgid "Turning one on needs both keys from your account with that provider."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:409
+msgid "Kept on your server, used only to check each booking’s challenge with the provider."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:439
+msgid "Sending a test email needs JavaScript."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:454
+msgid "Leave empty to use the site title."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:469
+msgid "Leave empty to use the site admin email. Use an address on your own domain, or many mail services will mark booking emails as spam."
+msgstr ""
+
+#. translators: %s: calendar name.
+#: src/Agenda/AgendaEmail.php:114
+#, php-format
+msgid "Today at %s"
+msgstr ""
+
+#. translators: %d: how many bookings await approval.
+#: src/Agenda/AgendaEmail.php:121
+#, php-format
+msgid "AWAITING APPROVAL (%d)"
+msgstr ""
+
+#. translators: 1: how many more bookings await approval, 2: link to every pending booking.
+#: src/Agenda/AgendaEmail.php:128
+#, php-format
+msgid "and %1$d more — review all: %2$s"
+msgstr ""
+
+#: src/Agenda/AgendaEmail.php:136
+msgid "TODAY"
+msgstr ""
+
+#: src/Agenda/AgendaEmail.php:141
+msgid "No appointments today."
+msgstr ""
+
+#. translators: %s: link to the settings screen.
+#: src/Agenda/AgendaEmail.php:146
+#, php-format
+msgid "Turn off these emails: %s"
+msgstr ""
+
+#. translators: 1: calendar name, 2: how many appointments there are today.
+#: src/Agenda/AgendaEmail.php:150
+#, php-format
+msgid "Today at %1$s: %2$d appointment"
+msgid_plural "Today at %1$s: %2$d appointments"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: "Today at <calendar>: N appointments", 2: how many bookings await approval.
+#: src/Agenda/AgendaEmail.php:157
+#, php-format
+msgid "%1$s, %2$d awaiting approval"
+msgid_plural "%1$s, %2$d awaiting approval"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: date, 2: start time, 3: end time, 4: visitor's name, email and phone.
+#: src/Agenda/AgendaEmail.php:179
+#, php-format
+msgid "%1$s %2$s–%3$s %4$s"
+msgstr ""
+
+#. translators: %s: link that opens the booking to approve it.
+#: src/Agenda/AgendaEmail.php:186
+#, php-format
+msgid "Approve: %s"
+msgstr ""
+
+#. translators: %s: link that opens the booking to reject it.
+#: src/Agenda/AgendaEmail.php:188
+#, php-format
+msgid "Reject: %s"
+msgstr ""
+
+#. translators: 1: start time, 2: end time, 3: visitor's name, email and phone, 4: status, such as (confirmed), 5: link to the booking.
+#: src/Agenda/AgendaEmail.php:204
+#, php-format
+msgid "%1$s–%2$s %3$s %4$s: %5$s"
+msgstr ""
+
+#: src/Agenda/AgendaEmail.php:208
+msgid "(pending)"
+msgstr ""
+
+#: src/Agenda/AgendaEmail.php:208
+msgid "(confirmed)"
+msgstr ""
+
+#: src/Agenda/AgendaEmail.php:223
+#: src/Reports/ReportEmail.php:424
+msgid "(no name)"
+msgstr ""
+
+#: src/AnswerText.php:31
+msgid "Yes"
+msgstr ""
+
+#: src/AnswerText.php:31
+msgid "No"
+msgstr ""
+
+#: src/Frontend/BookingWidget.php:126
+#: assets/src/booking/widget.js:861
+#: build/block/index.js:5
+#: build/booking/index.js:5
+#: build/manage/index.js:5
+msgid "Loading available times…"
+msgstr ""
+
+#: src/Frontend/ManagePage.php:99
+#: assets/src/manage/manage.js:356
+#: build/manage/index.js:15
+msgid "Your booking"
+msgstr ""
+
+#: src/Frontend/ManagePage.php:133
+msgid "Loading your booking…"
+msgstr ""
+
+#: src/Frontend/ManagePage.php:134
+msgid "Please turn on JavaScript to view your booking."
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:313
+msgid "Visitor’s name"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:314
+msgid "Visitor’s email"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:315
+msgid "Visitor’s phone, if given"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:316
+msgid "Visitor’s notes, if given"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:317
+msgid "Every custom field answer, one “Label: answer” line each"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:318
+msgid "Calendar name"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:319
+msgid "Site name"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:320
+msgid "Date, in the calendar’s timezone"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:321
+msgid "Start and end time, in the calendar’s timezone"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:322
+msgid "The calendar’s timezone"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:323
+msgid "Date, in the visitor’s timezone"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:324
+msgid "Start and end time, in the visitor’s timezone"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:325
+msgid "The visitor’s timezone"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:326
+msgid "Booking status, such as Confirmed or Awaiting approval"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:327
+msgid "Link where the visitor can view, cancel or change the booking"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:328
+msgid "Link to the booking on the Bookings screen"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:329
+msgid "Why the booking was cancelled, if a reason was given"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:330
+msgid "Rescheduled emails: the old date, in the calendar’s timezone"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:331
+msgid "Rescheduled emails: the old start time, in the calendar’s timezone"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:332
+msgid "Rescheduled emails: the old date, in the visitor’s timezone"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:333
+msgid "Rescheduled emails: the old start time, in the visitor’s timezone"
+msgstr ""
+
+#. translators: {visitor_date}, {visitor_time} and {visitor_timezone} are replaced with the booking's date and time in the visitor's timezone. Keep the braces.
+#: src/Notifications/BookingEmails.php:389
+msgid "Your time: {visitor_date}, {visitor_time} ({visitor_timezone})"
+msgstr ""
+
+#. translators: {name} is replaced with the visitor's name. Keep the braces.
+#: src/Notifications/BookingEmails.php:392
+msgid "Hi {name},"
+msgstr ""
+
+#. translators: {calendar} is replaced with the calendar name. Keep the braces.
+#: src/Notifications/BookingEmails.php:402
+msgid "New booking request for {calendar}. It needs your approval."
+msgstr ""
+
+#. translators: {calendar} is replaced with the calendar name. Keep the braces.
+#: src/Notifications/BookingEmails.php:404
+msgid "New booking for {calendar}."
+msgstr ""
+
+#. translators: {date}, {time} and {timezone} are replaced with the booking's date, time and timezone. Keep the braces.
+#: src/Notifications/BookingEmails.php:407
+#: src/Notifications/BookingEmails.php:538
+msgid "When: {date}, {time} ({timezone})"
+msgstr ""
+
+#. translators: {visitor_date}, {visitor_time} and {visitor_timezone} are replaced with the booking's date and time where the visitor is. Keep the braces.
+#: src/Notifications/BookingEmails.php:412
+msgid "Their time: {visitor_date}, {visitor_time} ({visitor_timezone})"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:416
+msgid "Notes:"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:425
+msgid "The time is held until you decide. The visitor is emailed either way."
+msgstr ""
+
+#. translators: {booking_url} is replaced with a link. Keep the braces.
+#: src/Notifications/BookingEmails.php:428
+#: src/Notifications/BookingEmails.php:590
+msgid "Approve or reject it: {booking_url}"
+msgstr ""
+
+#. translators: {calendar}, {date} and {time} are replaced with the calendar name and the booking's date and time. Keep the braces.
+#: src/Notifications/BookingEmails.php:434
+msgid "Booking request to approve: {calendar} on {date} at {time}"
+msgstr ""
+
+#. translators: {calendar}, {date} and {time} are replaced with the calendar name and the booking's date and time. Keep the braces.
+#: src/Notifications/BookingEmails.php:436
+msgid "New booking: {calendar} on {date} at {time}"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:446
+msgid "Good news: your booking request has been approved, and your booking is confirmed."
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:447
+#: assets/src/booking/widget.js:1500
+#: build/block/index.js:10
+#: build/booking/index.js:10
+#: build/manage/index.js:10
+msgid "Your booking is confirmed."
+msgstr ""
+
+#. translators: {manage_url} is replaced with a link. Keep the braces.
+#: src/Notifications/BookingEmails.php:457
+#: src/Notifications/BookingEmails.php:522
+msgid "To view or cancel your booking, visit: {manage_url}"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:460
+msgid "The attached file adds this booking to your calendar."
+msgstr ""
+
+#. translators: {calendar} and {date} are replaced with the calendar name and the booking's date. Keep the braces.
+#: src/Notifications/BookingEmails.php:466
+msgid "Your booking is approved: {calendar} on {date}"
+msgstr ""
+
+#. translators: {calendar} and {date} are replaced with the calendar name and the booking's date. Keep the braces.
+#: src/Notifications/BookingEmails.php:468
+msgid "Your booking is confirmed: {calendar} on {date}"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:474
+msgid "We’ve received your booking request. It isn’t confirmed yet: we’ll email you once it has been reviewed."
+msgstr ""
+
+#. translators: {manage_url} is replaced with a link. Keep the braces.
+#: src/Notifications/BookingEmails.php:483
+#: src/Notifications/BookingEmails.php:624
+msgid "To view or cancel your request, visit: {manage_url}"
+msgstr ""
+
+#. translators: {calendar} and {date} are replaced with the calendar name and the booking's date. Keep the braces.
+#: src/Notifications/BookingEmails.php:489
+msgid "Booking request received: {calendar} on {date}"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:495
+msgid "Sorry, your booking request could not be accepted."
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:502
+msgid "You’re welcome to book another time."
+msgstr ""
+
+#. translators: {calendar} and {date} are replaced with the calendar name and the booking's date. Keep the braces.
+#: src/Notifications/BookingEmails.php:507
+msgid "Your booking request was declined: {calendar} on {date}"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:513
+msgid "This is a reminder of your upcoming booking."
+msgstr ""
+
+#. translators: {calendar}, {date} and {time} are replaced with the calendar name and the booking's date and time. Keep the braces.
+#: src/Notifications/BookingEmails.php:528
+msgid "Reminder: {calendar} on {date} at {time}"
+msgstr ""
+
+#. translators: {calendar} is replaced with the calendar name. Keep the braces.
+#: src/Notifications/BookingEmails.php:535
+msgid "A booking for {calendar} was cancelled. The time is free again."
+msgstr ""
+
+#. translators: {cancel_reason} is replaced with why the booking was cancelled. Keep the braces.
+#: src/Notifications/BookingEmails.php:544
+#: src/Notifications/BookingEmails.php:563
+msgid "Reason: {cancel_reason}"
+msgstr ""
+
+#. translators: {calendar}, {date} and {time} are replaced with the calendar name and the booking's date and time. Keep the braces.
+#: src/Notifications/BookingEmails.php:548
+msgid "Booking cancelled: {calendar} on {date} at {time}"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:554
+msgid "Your booking has been cancelled."
+msgstr ""
+
+#. translators: {calendar} and {date} are replaced with the calendar name and the booking's date. Keep the braces.
+#: src/Notifications/BookingEmails.php:569
+msgid "Your booking is cancelled: {calendar} on {date}"
+msgstr ""
+
+#. translators: {calendar} is replaced with the calendar name. Keep the braces.
+#: src/Notifications/BookingEmails.php:575
+msgid "A booking for {calendar} was moved to a new time."
+msgstr ""
+
+#. translators: {date}, {time} and {timezone} are replaced with the booking's new date, time and timezone. Keep the braces.
+#: src/Notifications/BookingEmails.php:578
+msgid "New time: {date}, {time} ({timezone})"
+msgstr ""
+
+#. translators: {previous_date} and {previous_time} are replaced with the date and start time the booking had before. Keep the braces.
+#: src/Notifications/BookingEmails.php:582
+msgid "Was: {previous_date} at {previous_time}"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:587
+msgid "It is still a request that needs your approval."
+msgstr ""
+
+#. translators: {calendar}, {date} and {time} are replaced with the calendar name and the booking's new date and time. Keep the braces.
+#: src/Notifications/BookingEmails.php:595
+msgid "Booking rescheduled: {calendar}, now {date} at {time}"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:604
+msgid "Your booking request has been moved to a new time. It still isn’t confirmed: we’ll email you once it has been reviewed."
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:605
+msgid "Your booking has been moved to a new time."
+msgstr ""
+
+#. translators: {visitor_previous_date} and {visitor_previous_time} are replaced with the date and start time the booking had before, in the visitor's timezone. Keep the braces.
+#: src/Notifications/BookingEmails.php:616
+msgid "It was: {visitor_previous_date} at {visitor_previous_time} (your time)"
+msgstr ""
+
+#. translators: {previous_date} and {previous_time} are replaced with the date and start time the booking had before. Keep the braces.
+#: src/Notifications/BookingEmails.php:618
+msgid "It was: {previous_date} at {previous_time}"
+msgstr ""
+
+#. translators: {manage_url} is replaced with a link. Keep the braces.
+#: src/Notifications/BookingEmails.php:626
+msgid "To view or change your booking, visit: {manage_url}"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:627
+msgid "Links in earlier emails about this booking no longer work."
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:631
+msgid "The attached file updates this booking in your calendar."
+msgstr ""
+
+#. translators: {calendar} and {date} are replaced with the calendar name and the booking's new date. Keep the braces.
+#: src/Notifications/BookingEmails.php:638
+msgid "Your booking request has moved: {calendar} on {date}"
+msgstr ""
+
+#. translators: {calendar} and {date} are replaced with the calendar name and the booking's new date. Keep the braces.
+#: src/Notifications/BookingEmails.php:640
+msgid "Your booking has moved: {calendar} on {date}"
+msgstr ""
+
+#. translators: {name} is replaced with the visitor's name. Keep the braces.
+#: src/Notifications/BookingEmails.php:659
+msgid "Name: {name}"
+msgstr ""
+
+#. translators: {email} is replaced with the visitor's email. Keep the braces.
+#: src/Notifications/BookingEmails.php:661
+msgid "Email: {email}"
+msgstr ""
+
+#. translators: {phone} is replaced with the visitor's phone number. Keep the braces.
+#: src/Notifications/BookingEmails.php:666
+msgid "Phone: {phone}"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:733
+#: src/Privacy/PersonalData.php:168
+#: src/Reports/ReportEmail.php:438
+#: assets/src/bookings/status-badge.js:16
+#: assets/src/bookings/status-options.js:25
+#: build/bookings/index.js:5
+#: build/bookings/index.js:9
+#: build/reports/index.js:1
+msgid "Confirmed"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:735
+#: src/Reports/ReportEmail.php:440
+#: assets/src/bookings/status-badge.js:20
+#: assets/src/bookings/statuses.js:22
+#: build/bookings/index.js:5
+#: build/bookings/index.js:9
+#: build/reports/index.js:1
+msgid "Awaiting approval"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:737
+#: src/Privacy/PersonalData.php:168
+#: assets/src/bookings/status-badge.js:18
+#: assets/src/bookings/status-options.js:29
+#: assets/src/reports/sections.js:231
+#: build/bookings/index.js:5
+#: build/bookings/index.js:9
+#: build/reports/index.js:1
+#: build/reports/index.js:6
+msgid "Cancelled"
+msgstr ""
+
+#: src/Notifications/BookingEmails.php:739
+msgid "Declined"
+msgstr ""
+
+#: src/Notifications/TestEmail.php:143
+msgid "Sample Visitor"
+msgstr ""
+
+#: src/Notifications/TestEmail.php:147
+msgid "This is a test email. No booking was made."
+msgstr ""
+
+#: src/Privacy/PersonalData.php:78
+#: src/Privacy/PersonalData.php:94
+msgid "Yangra Scheduling bookings"
+msgstr ""
+
+#: src/Privacy/PersonalData.php:117
+msgid "Appointments booked on this site with this email address."
+msgstr ""
+
+#: src/Privacy/PersonalData.php:165
+#: assets/src/block/index.js:69
+#: assets/src/bookings/add-booking.js:192
+#: assets/src/bookings/booking-detail.js:176
+#: assets/src/bookings/booking-list.js:145
+#: assets/src/bookings/booking-list.js:398
+#: assets/src/bookings/day-view.js:126
+#: assets/src/reports/app.js:380
+#: assets/src/reports/app.js:514
+#: assets/src/reports/sections.js:225
+#: build/block/index.js:13
+#: build/bookings/index.js:2
+#: build/bookings/index.js:6
+#: build/bookings/index.js:9
+#: build/bookings/index.js:12
+#: build/bookings/index.js:17
+#: build/reports/index.js:6
+#: build/reports/index.js:9
+msgid "Calendar"
+msgstr ""
+
+#: src/Privacy/PersonalData.php:166
+msgid "Starts"
+msgstr ""
+
+#: src/Privacy/PersonalData.php:167
+msgid "Ends"
+msgstr ""
+
+#: src/Privacy/PersonalData.php:168
+#: assets/src/bookings/booking-list.js:168
+#: assets/src/bookings/booking-list.js:402
+#: assets/src/reports/app.js:518
+#: build/bookings/index.js:9
+#: build/bookings/index.js:12
+#: build/reports/index.js:9
+msgid "Status"
+msgstr ""
+
+#: src/Privacy/PersonalData.php:169
+#: assets/src/admin/calendar-list.js:60
+#: assets/src/admin/calendar-list.js:185
+#: assets/src/admin/general-tab.js:69
+#: assets/src/booking/widget.js:81
+#: assets/src/bookings/add-booking.js:248
+#: assets/src/bookings/booking-list.js:391
+#: assets/src/reports/app.js:510
+#: build/admin/index.js:20
+#: build/admin/index.js:24
+#: build/admin/index.js:25
+#: build/block/index.js:10
+#: build/booking/index.js:10
+#: build/bookings/index.js:3
+#: build/bookings/index.js:12
+#: build/manage/index.js:10
+#: build/reports/index.js:9
+msgid "Name"
+msgstr ""
+
+#: src/Privacy/PersonalData.php:170
+#: assets/src/admin/form-fields.js:44
+#: assets/src/booking/widget.js:86
+#: assets/src/bookings/add-booking.js:256
+#: assets/src/bookings/booking-detail.js:187
+#: build/admin/index.js:15
+#: build/block/index.js:10
+#: build/booking/index.js:10
+#: build/bookings/index.js:3
+#: build/bookings/index.js:6
+#: build/manage/index.js:10
+msgid "Email"
+msgstr ""
+
+#: src/Privacy/PersonalData.php:171
+#: assets/src/admin/form-tab.js:54
+#: assets/src/booking/widget.js:91
+#: assets/src/bookings/add-booking.js:266
+#: assets/src/bookings/booking-detail.js:193
+#: assets/src/bookings/booking-list.js:394
+#: build/admin/index.js:22
+#: build/block/index.js:10
+#: build/booking/index.js:10
+#: build/bookings/index.js:3
+#: build/bookings/index.js:6
+#: build/bookings/index.js:12
+#: build/manage/index.js:10
+msgid "Phone"
+msgstr ""
+
+#: src/Privacy/PersonalData.php:172
+#: assets/src/admin/form-tab.js:57
+#: assets/src/booking/widget.js:96
+#: assets/src/bookings/add-booking.js:279
+#: assets/src/bookings/booking-detail.js:202
+#: build/admin/index.js:22
+#: build/block/index.js:10
+#: build/booking/index.js:10
+#: build/bookings/index.js:3
+#: build/bookings/index.js:6
+#: build/manage/index.js:10
+msgid "Notes"
+msgstr ""
+
+#: src/Privacy/PersonalData.php:180
+msgid "Your timezone"
+msgstr ""
+
+#: src/Privacy/PersonalData.php:181
+msgid "Booked on"
+msgstr ""
+
+#: src/Privacy/PersonalData.php:182
+msgid "Privacy consent given"
+msgstr ""
+
+#: src/Privacy/PersonalData.php:183
+msgid "Cancelled on"
+msgstr ""
+
+#: src/Privacy/PolicyText.php:36
+msgid "Suggested text:"
+msgstr ""
+
+#: src/Privacy/PolicyText.php:37
+msgid "When you book an appointment on this site, we collect the name and email address you enter, and your phone number and notes if you give them. We also store the time you booked, your timezone so we can show times in it, and, if you are logged in, which account made the booking. If the booking form asks for your consent, we store when you gave it."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:38
+msgid "We use these details to manage your appointment: to confirm it, remind you of it, tell you if it is cancelled, and let you view or cancel it from the link in your confirmation email. The site’s staff can see your booking and may add an internal note to it."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:39
+msgid "To prevent spam, the number of bookings from your IP address and email address is counted for one hour. Both are stored for this only as one-way hashes."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:40
+msgid "If this site uses a CAPTCHA on its booking form, the CAPTCHA provider receives your IP address and information about your browser when you book."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:41
+msgid "You can ask for a copy of the booking details we hold about you, or ask us to erase them. Erasing removes your name, email address, phone number and notes from your bookings; the appointment times themselves are kept without them."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:42
+msgid "If you turned on data retention in Yangra Scheduling → Settings, say here how many days after an appointment its details are anonymized or deleted. If you use a CAPTCHA, name the provider and link to its privacy policy."
+msgstr ""
+
+#. translators: PHP date format for a report month, such as "November 2026".
+#: src/Reports/PeriodLabel.php:37
+msgctxt "report month"
+msgid "F Y"
+msgstr ""
+
+#. translators: 1: first date, 2: last date.
+#. translators: 1: start time, 2: end time.
+#: src/Reports/PeriodLabel.php:42
+#: src/Rest/BookingAdminController.php:704
+#, php-format
+msgid "%1$s – %2$s"
+msgstr ""
+
+#: src/Reports/ReportEmail.php:109
+#: assets/src/bookings/booking-list.js:149
+#: assets/src/reports/app.js:385
+#: build/bookings/index.js:9
+#: build/reports/index.js:9
+msgid "All calendars"
+msgstr ""
+
+#. translators: %s: the period compared with, such as "the previous week".
+#: src/Reports/ReportEmail.php:116
+#, php-format
+msgid "▲ / ▼: change since %s."
+msgstr ""
+
+#. translators: %s: link to the Reports screen.
+#: src/Reports/ReportEmail.php:141
+#, php-format
+msgid "View full report: %s"
+msgstr ""
+
+#. translators: %s: link to where these reports are turned off.
+#: src/Reports/ReportEmail.php:143
+#, php-format
+msgid "Turn off these reports: %s"
+msgstr ""
+
+#. translators: %s: calendar name, or "All calendars".
+#: src/Reports/ReportEmail.php:159
+#, php-format
+msgid "Daily report for %s"
+msgstr ""
+
+#. translators: %s: calendar name, or "All calendars".
+#: src/Reports/ReportEmail.php:162
+#, php-format
+msgid "Monthly report for %s"
+msgstr ""
+
+#. translators: %s: calendar name.
+#: src/Reports/ReportEmail.php:165
+#, php-format
+msgid "Weekly report for %s"
+msgstr ""
+
+#. translators: 1: calendar name, or "All calendars", 2: the day, such as "November 8, 2026".
+#: src/Reports/ReportEmail.php:181
+#, php-format
+msgid "Daily report: %1$s, %2$s"
+msgstr ""
+
+#. translators: 1: calendar name, or "All calendars", 2: the month, such as "October 2026".
+#: src/Reports/ReportEmail.php:184
+#, php-format
+msgid "Monthly report: %1$s, %2$s"
+msgstr ""
+
+#. translators: 1: calendar name, 2: the week, such as "November 2, 2026 – November 8, 2026".
+#: src/Reports/ReportEmail.php:187
+#, php-format
+msgid "Weekly report: %1$s, %2$s"
+msgstr ""
+
+#: src/Reports/ReportEmail.php:202
+msgid "NEW ACTIVITY"
+msgstr ""
+
+#. translators: %s: how many bookings were made, with the change since the period before when shown.
+#: src/Reports/ReportEmail.php:204
+#, php-format
+msgid "New bookings: %s"
+msgstr ""
+
+#. translators: %s: how many bookings were cancelled, with the change since the period before when shown.
+#: src/Reports/ReportEmail.php:206
+#, php-format
+msgid "Cancellations: %s"
+msgstr ""
+
+#. translators: %s: cancellations as a percentage of new bookings, such as 20%, or a dash when there were no new bookings.
+#: src/Reports/ReportEmail.php:208
+#, php-format
+msgid "Cancel rate: %s"
+msgstr ""
+
+#. translators: %s: how many bookings were approved, with the change.
+#: src/Reports/ReportEmail.php:214
+#, php-format
+msgid "Approved: %s"
+msgstr ""
+
+#. translators: %s: how many bookings were rejected, with the change.
+#: src/Reports/ReportEmail.php:216
+#, php-format
+msgid "Rejected: %s"
+msgstr ""
+
+#. translators: %s: how many bookings were moved to another time, with the change.
+#: src/Reports/ReportEmail.php:220
+#, php-format
+msgid "Rescheduled: %s"
+msgstr ""
+
+#. translators: %d: how many bookings are awaiting approval now.
+#: src/Reports/ReportEmail.php:224
+#, php-format
+msgid "Awaiting approval now: %d"
+msgstr ""
+
+#. translators: 1: "Awaiting approval now: N", 2: link to the Bookings list of them.
+#: src/Reports/ReportEmail.php:227
+#, php-format
+msgid "%1$s — review: %2$s"
+msgstr ""
+
+#: src/Reports/ReportEmail.php:245
+msgid "CANCELLATIONS"
+msgstr ""
+
+#. translators: %d: how many bookings visitors cancelled.
+#: src/Reports/ReportEmail.php:247
+#, php-format
+msgid "By visitors: %d"
+msgstr ""
+
+#. translators: %d: how many bookings the site owner or staff cancelled.
+#: src/Reports/ReportEmail.php:249
+#, php-format
+msgid "By you: %d"
+msgstr ""
+
+#. translators: %d: how many cancellations were made before the plugin recorded who made them.
+#: src/Reports/ReportEmail.php:253
+#, php-format
+msgid "Not recorded: %d"
+msgstr ""
+
+#: src/Reports/ReportEmail.php:257
+msgid "Your latest reasons:"
+msgstr ""
+
+#. translators: 1: date it was cancelled, 2: the reason given.
+#: src/Reports/ReportEmail.php:262
+#, php-format
+msgid "- %1$s: %2$s"
+msgstr ""
+
+#: src/Reports/ReportEmail.php:281
+msgid "APPOINTMENTS HELD"
+msgstr ""
+
+#. translators: %s: how many appointments took place, with the change since the period before when shown.
+#: src/Reports/ReportEmail.php:283
+#, php-format
+msgid "Appointments: %s"
+msgstr ""
+
+#. translators: 1: weekday name, 2: appointments on it.
+#. translators: 1: a start time, such as 9:00 AM, 2: appointments starting in that hour.
+#. translators: 1: a weekday or start time, 2: appointments.
+#: src/Reports/ReportEmail.php:296
+#: src/Reports/ReportEmail.php:301
+#: assets/src/reports/sections.js:276
+#: build/reports/index.js:7
+#, php-format,js-format
+msgid "%1$s (%2$d)"
+msgstr ""
+
+#. translators: %s: up to three weekdays with their appointments, such as "Monday (4), Friday (2)".
+#: src/Reports/ReportEmail.php:305
+#, php-format
+msgid "Busiest days: %s"
+msgstr ""
+
+#. translators: %s: up to three start times with their appointments, such as "9:00 AM (3), 2:00 PM (2)".
+#: src/Reports/ReportEmail.php:307
+#, php-format
+msgid "Busiest start times: %s"
+msgstr ""
+
+#: src/Reports/ReportEmail.php:320
+msgid "BY CALENDAR"
+msgstr ""
+
+#. translators: 1: calendar name, 2: new bookings, 3: cancellations, 4: appointments held, 5: appointments coming up.
+#: src/Reports/ReportEmail.php:324
+#, php-format
+msgid "%1$s: %2$d new, %3$d cancelled, %4$d held, %5$d coming up"
+msgstr ""
+
+#. translators: %d: ID of a calendar since deleted.
+#: src/Reports/ReportEmail.php:326
+#: src/Rest/ReportAdminController.php:291
+#, php-format
+msgid "Calendar %d"
+msgstr ""
+
+#. translators: %s: what's ahead, such as "November 9, 2026 – November 15, 2026".
+#: src/Reports/ReportEmail.php:347
+#, php-format
+msgid "COMING UP: %s"
+msgstr ""
+
+#. translators: %d: how many more appointments there are.
+#. translators: %d: number of appointments not listed.
+#: src/Reports/ReportEmail.php:355
+#: assets/src/reports/app.js:555
+#: build/reports/index.js:10
+#, php-format,js-format
+msgid "and %d more"
+msgid_plural "and %d more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Reports/ReportEmail.php:358
+msgid "No appointments yet."
+msgstr ""
+
+#. translators: %d: a count that is the same as in the period before.
+#: src/Reports/ReportEmail.php:376
+#, php-format
+msgid "%d (no change)"
+msgstr ""
+
+#. translators: 1: a count, 2: ▲ for more than the period before or ▼ for fewer, 3: by how many.
+#: src/Reports/ReportEmail.php:381
+#, php-format
+msgid "%1$d (%2$s %3$d)"
+msgstr ""
+
+#: src/Reports/ReportEmail.php:397
+msgid "the day before"
+msgstr ""
+
+#: src/Reports/ReportEmail.php:399
+msgid "the week before"
+msgstr ""
+
+#: src/Reports/ReportEmail.php:401
+msgid "the month before"
+msgstr ""
+
+#: src/Reports/ReportEmail.php:403
+msgid "the same number of days before"
+msgstr ""
+
+#. translators: 1: date, 2: start time, 3: end time, 4: visitor's name, 5: status, such as Confirmed.
+#: src/Reports/ReportEmail.php:420
+#, php-format
+msgid "%1$s, %2$s–%3$s: %4$s (%5$s)"
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:303
+msgid "Sorry, you are not allowed to manage bookings."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:453
+msgid "already cancelled or rejected"
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:455
+msgid "already started"
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:457
+msgid "not found"
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:459
+msgid "could not be cancelled"
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:580
+#: src/Rest/CalendarAdminController.php:613
+#: assets/src/admin/date-overrides.js:138
+#: build/admin/index.js:11
+msgid "Choose a valid date."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:719
+msgid "This booking does not exist. It may have been deleted."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:723
+#: src/Rest/CalendarAdminController.php:465
+#: src/Rest/TestEmailController.php:122
+msgid "This calendar does not exist. It may have been deleted."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:727
+msgid "This booking is cancelled or rejected, so this can’t be done. Reload the page to see its status."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:731
+msgid "The booking is already at this time. Choose a different time."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:735
+msgid "This booking is no longer awaiting approval. Reload the page to see its status."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:739
+msgid "This time has no seats left. Choose another time."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:743
+msgid "This day already has as many bookings as the calendar allows per day. Choose another day, or tick “Ignore minimum notice and booking window”."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:747
+msgid "This email address already has a booking at this time."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:751
+msgid "This time can’t be booked: it has passed or is not one of the calendar’s slots. Choose another time."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:754
+msgid "This time is inside the calendar’s minimum notice. Choose a later time, or tick “Ignore minimum notice and booking window”."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:757
+msgid "This time is past the calendar’s booking window. Choose an earlier time, or tick “Ignore minimum notice and booking window”."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:760
+msgid "Check the highlighted fields."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:768
+msgid "This could not be done. Reload the page and try again."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:783
+#: src/Rest/BookingController.php:614
+msgid "This field is required."
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Rest/BookingAdminController.php:790
+#, php-format
+msgid "Keep the note under %d characters."
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Rest/BookingAdminController.php:793
+#, php-format
+msgid "Keep the reason under %d characters."
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Rest/BookingAdminController.php:796
+#, php-format
+msgid "Keep the notes under %d characters."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:798
+#: src/Rest/BookingController.php:620
+msgid "This is too long."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:804
+msgid "Enter a valid email address."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:806
+msgid "Enter a valid phone number."
+msgstr ""
+
+#: src/Rest/BookingAdminController.php:808
+msgid "Enter a valid value."
+msgstr ""
+
+#: src/Rest/BookingController.php:270
+msgid "Invalid date range."
+msgstr ""
+
+#: src/Rest/BookingController.php:293
+msgid "Invalid date."
+msgstr ""
+
+#: src/Rest/BookingController.php:451
+msgid "You’ve made several bookings in a short time. Please try again in an hour."
+msgstr ""
+
+#: src/Rest/BookingController.php:455
+msgid "Please complete the challenge and try again."
+msgstr ""
+
+#: src/Rest/BookingController.php:459
+msgid "The challenge could not be checked right now. Please try again in a moment."
+msgstr ""
+
+#: src/Rest/BookingController.php:463
+#: src/Rest/BookingController.php:510
+msgid "Your session has expired. Please reload the page and try again."
+msgstr ""
+
+#: src/Rest/BookingController.php:468
+msgid "This booking could not be made. Please try again."
+msgstr ""
+
+#: src/Rest/BookingController.php:528
+msgid "This calendar is not available."
+msgstr ""
+
+#: src/Rest/BookingController.php:532
+msgid "Please log in to book this calendar."
+msgstr ""
+
+#: src/Rest/BookingController.php:536
+msgid "You’ve already booked this time."
+msgstr ""
+
+#: src/Rest/BookingController.php:540
+msgid "Sorry, this time was just booked. Please pick another time."
+msgstr ""
+
+#: src/Rest/BookingController.php:544
+msgid "Sorry, this day is now fully booked. Please pick another day."
+msgstr ""
+
+#: src/Rest/BookingController.php:548
+msgid "This time can no longer be booked. Please pick another time."
+msgstr ""
+
+#: src/Rest/BookingController.php:551
+msgid "This time is too soon to book. Please pick a later time."
+msgstr ""
+
+#: src/Rest/BookingController.php:554
+msgid "This time is too far ahead to book. Please pick an earlier time."
+msgstr ""
+
+#: src/Rest/BookingController.php:557
+msgid "This link doesn’t match a booking. Check that you opened the whole link from your email."
+msgstr ""
+
+#: src/Rest/BookingController.php:561
+#: src/Rest/ManageController.php:327
+msgid "This booking can’t be cancelled online. To cancel, please contact us."
+msgstr ""
+
+#: src/Rest/BookingController.php:565
+msgid "It’s too late to change this booking online. Please contact us."
+msgstr ""
+
+#: src/Rest/BookingController.php:569
+msgid "This booking can’t be moved online. To change it, please contact us."
+msgstr ""
+
+#: src/Rest/BookingController.php:573
+msgid "This booking is no longer active, so it can’t be changed."
+msgstr ""
+
+#: src/Rest/BookingController.php:577
+msgid "This booking isn’t confirmed, so it can’t be added to a calendar."
+msgstr ""
+
+#: src/Rest/BookingController.php:581
+msgid "Your booking is already at this time. Please pick a different time."
+msgstr ""
+
+#: src/Rest/BookingController.php:585
+msgid "Please check the highlighted fields."
+msgstr ""
+
+#: src/Rest/BookingController.php:592
+msgid "This booking could not be made."
+msgstr ""
+
+#: src/Rest/BookingController.php:609
+msgid "Please agree to the privacy policy to book."
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Rest/BookingController.php:618
+#, php-format
+msgid "Please keep this under %d characters."
+msgstr ""
+
+#: src/Rest/BookingController.php:622
+#: src/Rest/BookingController.php:633
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: src/Rest/BookingController.php:624
+msgid "Please enter a number."
+msgstr ""
+
+#: src/Rest/BookingController.php:626
+msgid "Please enter a valid date."
+msgstr ""
+
+#: src/Rest/BookingController.php:628
+msgid "Please choose one of the options."
+msgstr ""
+
+#: src/Rest/BookingController.php:635
+msgid "Please enter a valid phone number."
+msgstr ""
+
+#: src/Rest/BookingController.php:637
+#: src/Rest/CalendarAdminController.php:631
+msgid "Please enter a valid value."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:177
+msgid "Sorry, you are not allowed to manage calendars."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:469
+msgid "Some settings need fixing. Check the highlighted fields."
+msgstr ""
+
+#. translators: %s: what was typed in place of an email address.
+#: src/Rest/CalendarAdminController.php:497
+#, php-format
+msgid "“%s” is not a valid email address."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:498
+#: src/Rest/CalendarAdminController.php:583
+msgid "Enter valid email addresses, one per line."
+msgstr ""
+
+#. translators: %s: weekday name, such as Monday.
+#: src/Rest/CalendarAdminController.php:507
+#, php-format
+msgid "On %s, each time range must end after it starts."
+msgstr ""
+
+#. translators: %s: weekday name, such as Monday.
+#: src/Rest/CalendarAdminController.php:510
+#, php-format
+msgid "Time ranges on %s overlap. Shorten or remove one."
+msgstr ""
+
+#. translators: %s: weekday name, such as Monday.
+#: src/Rest/CalendarAdminController.php:513
+#, php-format
+msgid "Times on %s must be between 00:00 and 24:00."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:523
+msgid "Send each reminder between 5 minutes and 30 days before the appointment."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:524
+msgid "Enter each reminder as a whole number of minutes, hours or days."
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Rest/CalendarAdminController.php:535
+#, php-format
+msgid "The name must be %d characters or fewer."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:536
+msgid "Enter a name for this calendar."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:538
+msgid "Choose a timezone from the list."
+msgstr ""
+
+#. translators: %d: maximum number of minutes.
+#: src/Rest/CalendarAdminController.php:541
+#, php-format
+msgid "Slot length must be a whole number of minutes, from 1 to %d."
+msgstr ""
+
+#. translators: %d: maximum number of minutes.
+#: src/Rest/CalendarAdminController.php:544
+#, php-format
+msgid "Buffer must be a whole number of minutes, from 0 to %d."
+msgstr ""
+
+#. translators: %d: maximum number of seats.
+#: src/Rest/CalendarAdminController.php:547
+#, php-format
+msgid "Seats per slot must be a whole number, from 1 to %d."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:550
+msgid "Minimum notice must be shorter than the booking window."
+msgstr ""
+
+#. translators: %d: maximum number of days.
+#: src/Rest/CalendarAdminController.php:552
+#, php-format
+msgid "Minimum notice must be a whole number of minutes, up to %d days."
+msgstr ""
+
+#. translators: %d: maximum number of days.
+#: src/Rest/CalendarAdminController.php:555
+#, php-format
+msgid "Booking window must be a whole number of days, from 1 to %d."
+msgstr ""
+
+#. translators: %d: maximum number of hours.
+#: src/Rest/CalendarAdminController.php:558
+#, php-format
+msgid "Cancellation cutoff must be a whole number of hours, from 0 to %d."
+msgstr ""
+
+#. translators: %d: largest cap allowed.
+#: src/Rest/CalendarAdminController.php:561
+#, php-format
+msgid "Max bookings per day must be a whole number, from 0 (no limit) to %d."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:563
+msgid "Require approval must be on or off."
+msgstr ""
+
+#. translators: %d: most reminders allowed.
+#: src/Rest/CalendarAdminController.php:567
+#, php-format
+msgid "A calendar can have at most %d reminders."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:568
+msgid "The reminders could not be read. Reload the page and try again."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:570
+msgid "Allow visitor reschedule must be on or off."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:572
+msgid "Send daily agenda must be on or off."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:574
+msgid "Enter the send time as hours and minutes, such as 07:00."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:576
+msgid "Choose daily, weekly, monthly or off."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:578
+msgid "Also send to site admin must be on or off."
+msgstr ""
+
+#. translators: %d: most addresses allowed.
+#: src/Rest/CalendarAdminController.php:582
+#, php-format
+msgid "Enter at most %d addresses."
+msgstr ""
+
+#. translators: %d: most fields allowed.
+#: src/Rest/CalendarAdminController.php:587
+#, php-format
+msgid "A form can have at most %d custom fields."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:588
+msgid "The custom fields could not be read. Reload the page and try again."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:591
+msgid "Choose off, optional or required."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:595
+#: src/Rest/CalendarAdminController.php:605
+msgid "This setting could not be read. Reload the page and try again."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:597
+msgid "Choose what visitors see after booking."
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Rest/CalendarAdminController.php:601
+#, php-format
+msgid "The message must be %d characters or fewer."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:604
+msgid "Enter the message to show, or choose another option."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:608
+msgid "Enter the address of the page to go to, or choose another option."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:609
+msgid "Enter a full web address starting with https:// or http://, such as https://example.com/thank-you."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:611
+msgid "The weekly hours could not be read. Reload the page and try again."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:617
+msgid "Each time range must end after it starts."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:619
+msgid "These time ranges overlap. Shorten or remove one."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:621
+msgid "Times must be between 00:00 and 24:00."
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Rest/CalendarAdminController.php:647
+#, php-format
+msgid "The label must be %d characters or fewer."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:648
+msgid "Enter a label for this field."
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Rest/CalendarAdminController.php:651
+#, php-format
+msgid "Help text must be %d characters or fewer."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:653
+msgid "Choose a field type from the list."
+msgstr ""
+
+#. translators: %d: most options allowed.
+#: src/Rest/CalendarAdminController.php:658
+#, php-format
+msgid "Enter at most %d options."
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Rest/CalendarAdminController.php:661
+#, php-format
+msgid "Each option must be %d characters or fewer."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:663
+msgid "Enter at least one option, one per line."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:666
+msgid "This field could not be read. Reload the page and try again."
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Rest/CalendarAdminController.php:683
+#, php-format
+msgid "The subject must be %d characters or fewer."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:685
+msgid "The subject must be a single line."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:687
+msgid "Enter a subject, or reset this email to the default."
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Rest/CalendarAdminController.php:694
+#, php-format
+msgid "The email text must be %d characters or fewer."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:695
+msgid "Enter the email text, or reset this email to the default."
+msgstr ""
+
+#: src/Rest/CalendarAdminController.php:698
+msgid "The email templates could not be read. Reload the page and try again."
+msgstr ""
+
+#: src/Rest/ManageController.php:313
+msgid "It’s too late to move this booking online. To change it, please contact us."
+msgstr ""
+
+#: src/Rest/ManageController.php:333
+msgid "This booking has already started, so it can’t be cancelled online."
+msgstr ""
+
+#. translators: %s: number of hours, such as 24.
+#: src/Rest/ManageController.php:336
+#, php-format
+msgid "Bookings can be cancelled online until %s hour before they start, so this one can’t be any more. To cancel, please contact us."
+msgid_plural "Bookings can be cancelled online until %s hours before they start, so this one can’t be any more. To cancel, please contact us."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Rest/ReportAdminController.php:139
+msgid "Sorry, you are not allowed to see reports."
+msgstr ""
+
+#: src/Rest/ReportAdminController.php:159
+msgid "That calendar no longer exists."
+msgstr ""
+
+#. translators: %d: most days a custom range may span.
+#: src/Rest/ReportAdminController.php:177
+#, php-format
+msgid "Choose a start date on or before the end date, at most %d days apart."
+msgstr ""
+
+#: src/Rest/TestEmailController.php:113
+msgid "Enter one valid email address to send the test to."
+msgstr ""
+
+#. translators: %d: most test emails allowed a minute.
+#: src/Rest/TestEmailController.php:133
+#, php-format
+msgid "You can send up to %d test emails a minute. Wait a moment and try again."
+msgstr ""
+
+#: src/Rest/TestEmailController.php:145
+msgid "WordPress could not send the email. Check your site’s mail setup, such as your SMTP plugin’s settings."
+msgstr ""
+
+#. translators: %s: the error the mailer gave.
+#: src/Rest/TestEmailController.php:147
+#, php-format
+msgid "WordPress could not send the email: %s"
+msgstr ""
+
+#. translators: %s: email address.
+#: src/Rest/TestEmailController.php:157
+#, php-format
+msgid "Sent to %s. Check your inbox and spam folder."
+msgstr ""
+
+#: src/Schema.php:302
+#: assets/src/reports/app.js:320
+#: build/reports/index.js:9
+msgid "Appointments"
+msgstr ""
+
+#. translators: %s: what was typed in place of an email address.
+#: src/Settings.php:150
+#, php-format
+msgid "“%s” is not a valid email address. The sender address was not changed."
+msgstr ""
+
+#: src/Settings.php:167
+msgid "The CAPTCHA needs both a site key and a secret key, so it was left off."
+msgstr ""
+
+#. translators: 1: fewest hours allowed, 2: most hours allowed.
+#: src/Settings.php:192
+#, php-format
+msgid "Send the reminder between %1$d and %2$d hours before the appointment. The reminder time was not changed."
+msgstr ""
+
+#. translators: 1: fewest days allowed, 2: most days allowed.
+#: src/Settings.php:216
+#, php-format
+msgid "Choose between %1$d and %2$d days for data retention. The number of days was not changed."
+msgstr ""
+
+#: yangra-scheduling.php:27
+msgid "Yangra Scheduling is missing its dependencies. Please run \"composer install\" in the plugin folder."
+msgstr ""
+
+#: assets/src/admin/agenda-fields.js:24
+#: build/admin/index.js:16
+msgid "Send daily agenda"
+msgstr ""
+
+#: assets/src/admin/agenda-fields.js:27
+#: build/admin/index.js:16
+msgid "Every day, the people above get the bookings awaiting your approval and the day’s appointments. Days with neither are skipped."
+msgstr ""
+
+#: assets/src/admin/agenda-fields.js:44
+#: build/admin/index.js:16
+msgid "Send it at"
+msgstr ""
+
+#: assets/src/admin/agenda-fields.js:47
+#: build/admin/index.js:16
+msgid "In this calendar’s timezone (General tab)."
+msgstr ""
+
+#: assets/src/admin/availability-tab.js:42
+#: build/admin/index.js:20
+msgid "Weekly hours"
+msgstr ""
+
+#. translators: %s: timezone name.
+#: assets/src/admin/availability-tab.js:46
+#: build/admin/index.js:21
+#, js-format
+msgid "When visitors can book each week, in %s. Add more than one range to a day for breaks, such as 9:00–12:00 and 13:00–17:00. End at 00:00 to stay open until midnight."
+msgstr ""
+
+#: assets/src/admin/availability-tab.js:75
+#: assets/src/admin/date-overrides.js:297
+#: build/admin/index.js:7
+#: build/admin/index.js:21
+msgid "Closed"
+msgstr ""
+
+#. translators: 1: weekday, 2: range number.
+#: assets/src/admin/availability-tab.js:83
+#: build/admin/index.js:22
+#, js-format
+msgid "%1$s, range %2$d"
+msgstr ""
+
+#: assets/src/admin/availability-tab.js:118
+#: build/admin/index.js:22
+msgid "Open this day"
+msgstr ""
+
+#: assets/src/admin/availability-tab.js:122
+#: assets/src/admin/date-overrides.js:502
+#: build/admin/index.js:13
+#: build/admin/index.js:22
+msgid "Add a range"
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:57
+#: build/admin/index.js:22
+msgid "This calendar could not be loaded."
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:106
+#: build/admin/index.js:23
+msgid "Calendar saved."
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:119
+#: build/admin/index.js:23
+msgid "The calendar could not be saved."
+msgstr ""
+
+#. translators: %s: calendar name.
+#: assets/src/admin/calendar-editor.js:154
+#: build/admin/index.js:23
+#, js-format
+msgid "Edit “%s”"
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:210
+#: build/admin/index.js:23
+msgid "Save changes"
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:214
+#: build/admin/index.js:23
+msgid "You have unsaved changes."
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:234
+#: build/admin/index.js:23
+msgid "← All calendars"
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:252
+#: build/admin/index.js:23
+msgid "Embed it with:"
+msgstr ""
+
+#. translators: %d: calendar ID.
+#: assets/src/admin/calendar-editor.js:257
+#: build/admin/index.js:24
+#, js-format
+msgid "Calendar ID: %d"
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:263
+#: build/admin/index.js:24
+msgid "Or, in the block editor, add the Yangra Booking Calendar block."
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:270
+#: build/admin/index.js:24
+msgid "Shortcode options"
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:273
+#: build/admin/index.js:24
+msgid "With every option:"
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:281
+#: build/admin/index.js:24
+msgid "The calendar’s ID. Without it, the first calendar."
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:290
+#: build/admin/index.js:24
+msgid "First day of the week: a weekday name such as “sunday” or “monday”, or a number from 0 (Sunday) to 6 (Saturday). Without it, the site’s “Week starts on” setting."
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:299
+#: build/admin/index.js:24
+msgid "Accent color for available days, times and buttons, as a hex code such as #2563eb. Text on it switches between dark and white to stay readable. Without it, blue (#2563eb), or your theme’s --yangra-booking-accent if it sets one."
+msgstr ""
+
+#: assets/src/admin/calendar-editor.js:306
+#: build/admin/index.js:24
+msgid "In the block editor, the Yangra Booking Calendar block has the same options in its sidebar."
+msgstr ""
+
+#: assets/src/admin/calendar-list.js:30
+#: assets/src/bookings/app.js:35
+#: assets/src/reports/app.js:91
+#: build/admin/index.js:24
+#: build/bookings/index.js:19
+#: build/reports/index.js:7
+msgid "The calendars could not be loaded."
+msgstr ""
+
+#: assets/src/admin/calendar-list.js:49
+#: build/admin/index.js:24
+msgid "There are no calendars yet. Add one to start taking bookings."
+msgstr ""
+
+#: assets/src/admin/calendar-list.js:63
+#: build/admin/index.js:24
+msgid "Slot length"
+msgstr ""
+
+#: assets/src/admin/calendar-list.js:66
+#: assets/src/admin/general-tab.js:144
+#: build/admin/index.js:20
+#: build/admin/index.js:24
+msgid "Seats per slot"
+msgstr ""
+
+#: assets/src/admin/calendar-list.js:69
+#: build/admin/index.js:24
+msgid "Shortcode"
+msgstr ""
+
+#. translators: %d: number of minutes.
+#: assets/src/admin/calendar-list.js:106
+#: build/admin/index.js:25
+#, js-format
+msgid "%d min"
+msgstr ""
+
+#: assets/src/admin/calendar-list.js:170
+#: build/admin/index.js:25
+msgid "The calendar could not be created."
+msgstr ""
+
+#: assets/src/admin/calendar-list.js:181
+#: assets/src/bookings/day-view.js:107
+#: assets/src/reports/app.js:167
+#: build/admin/index.js:25
+#: build/bookings/index.js:17
+#: build/reports/index.js:7
+msgid "Add a calendar"
+msgstr ""
+
+#: assets/src/admin/calendar-list.js:198
+#: build/admin/index.js:25
+msgid "Add calendar"
+msgstr ""
+
+#: assets/src/admin/copy-button.js:29
+#: build/admin/index.js:1
+msgid "Shortcode copied."
+msgstr ""
+
+#: assets/src/admin/copy-button.js:48
+#: build/admin/index.js:1
+msgid "Copy shortcode"
+msgstr ""
+
+#: assets/src/admin/copy-button.js:52
+#: build/admin/index.js:1
+msgid "Copied!"
+msgstr ""
+
+#: assets/src/admin/copy-button.js:53
+#: build/admin/index.js:1
+msgid "Copy"
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:80
+#: build/admin/index.js:4
+msgid "Date overrides could not be loaded."
+msgstr ""
+
+#. translators: %s: date.
+#: assets/src/admin/date-overrides.js:127
+#: build/admin/index.js:11
+#, js-format
+msgid "Override for %s saved."
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:146
+#: build/admin/index.js:11
+msgid "The override could not be saved."
+msgstr ""
+
+#. translators: %s: date.
+#: assets/src/admin/date-overrides.js:172
+#: build/admin/index.js:10
+#, js-format
+msgid "Override for %s removed. The weekly hours apply again."
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:184
+#: build/admin/index.js:10
+msgid "The override could not be removed."
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:197
+#: build/admin/index.js:4
+msgid "Date overrides"
+msgstr ""
+
+#. translators: %s: timezone name.
+#: assets/src/admin/date-overrides.js:201
+#: build/admin/index.js:5
+#, js-format
+msgid "Close a date, such as a holiday, or give it different hours, without changing the weekly hours. Dates and times are in %s. Overrides are saved as soon as you add, change or remove them."
+msgstr ""
+
+#. translators: 1: number of bookings, 2: date.
+#: assets/src/admin/date-overrides.js:226
+#: build/admin/index.js:6
+#, js-format
+msgid "%1$d booking on %2$s is outside the new hours:"
+msgid_plural "%1$d bookings on %2$s are outside the new hours:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: date and time, 2: visitor name, 3: email address.
+#: assets/src/admin/date-overrides.js:241
+#: build/admin/index.js:7
+#, js-format
+msgid "%1$s: %2$s (%3$s)"
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:253
+#: build/admin/index.js:7
+msgid "They have not been cancelled. Contact the visitors if they need to move."
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:271
+#: build/admin/index.js:7
+msgid "No date overrides. Every date follows the weekly hours."
+msgstr ""
+
+#. translators: %s: date.
+#: assets/src/admin/date-overrides.js:307
+#: build/admin/index.js:8
+#, js-format
+msgid "Edit the override for %s"
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:315
+#: build/admin/index.js:8
+msgid "Edit"
+msgstr ""
+
+#. translators: %s: date.
+#: assets/src/admin/date-overrides.js:324
+#: build/admin/index.js:9
+#, js-format
+msgid "Remove the override for %s"
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:332
+#: assets/src/admin/range-row.js:60
+#: assets/src/admin/reminder-fields.js:207
+#: build/admin/index.js:4
+#: build/admin/index.js:10
+#: build/admin/index.js:20
+msgid "Remove"
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:346
+#: assets/src/admin/date-overrides.js:386
+#: build/admin/index.js:10
+#: build/admin/index.js:11
+msgid "Add a date override"
+msgstr ""
+
+#. translators: %s: date.
+#: assets/src/admin/date-overrides.js:389
+#: build/admin/index.js:12
+#, js-format
+msgid "Override for %s"
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:414
+#: assets/src/admin/form-fields.js:45
+#: assets/src/bookings/add-booking.js:207
+#: assets/src/bookings/reschedule.js:168
+#: assets/src/reports/app.js:504
+#: build/admin/index.js:12
+#: build/admin/index.js:15
+#: build/bookings/index.js:2
+#: build/bookings/index.js:4
+#: build/reports/index.js:9
+msgid "Date"
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:420
+#: build/admin/index.js:12
+msgid "This date already has an override. Saving replaces it."
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:432
+#: build/admin/index.js:12
+msgid "Hours on this date"
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:436
+#: build/admin/index.js:12
+msgid "Closed all day"
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:440
+#: assets/src/admin/date-overrides.js:456
+#: build/admin/index.js:12
+msgid "Custom hours"
+msgstr ""
+
+#. translators: %d: range number.
+#: assets/src/admin/date-overrides.js:463
+#: build/admin/index.js:13
+#, js-format
+msgid "Range %d"
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:521
+#: build/admin/index.js:13
+msgid "Save override"
+msgstr ""
+
+#: assets/src/admin/date-overrides.js:528
+#: build/admin/index.js:13
+msgid "Cancel"
+msgstr ""
+
+#: assets/src/admin/email-templates.js:67
+#: build/admin/index.js:16
+msgid "Email templates"
+msgstr ""
+
+#: assets/src/admin/email-templates.js:69
+#: build/admin/index.js:16
+msgid "Write your own subject and text for any email this calendar sends. Emails are plain text. Calendar files and reply-to addresses are added as usual."
+msgstr ""
+
+#: assets/src/admin/email-templates.js:79
+#: build/admin/index.js:16
+msgid "To the people above"
+msgstr ""
+
+#: assets/src/admin/email-templates.js:81
+#: build/admin/index.js:16
+msgid "To the visitor"
+msgstr ""
+
+#. translators: %s: email name, such as Reminder.
+#: assets/src/admin/email-templates.js:116
+#: build/admin/index.js:17
+#, js-format
+msgid "%s (customized)"
+msgstr ""
+
+#: assets/src/admin/email-templates.js:138
+#: build/admin/index.js:17
+msgid "Subject"
+msgstr ""
+
+#: assets/src/admin/email-templates.js:149
+#: assets/src/admin/form-fields.js:38
+#: build/admin/index.js:15
+#: build/admin/index.js:17
+msgid "Text"
+msgstr ""
+
+#: assets/src/admin/email-templates.js:152
+#: build/admin/index.js:17
+msgid "A line whose placeholders are all empty is left out, such as “Phone: {phone}” when the visitor gave none."
+msgstr ""
+
+#: assets/src/admin/email-templates.js:170
+#: build/admin/index.js:17
+msgid "Reset to default"
+msgstr ""
+
+#: assets/src/admin/email-templates.js:177
+#: build/admin/index.js:17
+msgid "This email uses the built-in text, which leaves out lines that don’t apply and adapts to the visitor’s timezone."
+msgstr ""
+
+#: assets/src/admin/email-templates.js:190
+#: build/admin/index.js:17
+msgid "Customize"
+msgstr ""
+
+#: assets/src/admin/email-templates.js:209
+#: build/admin/index.js:17
+msgid "Placeholders"
+msgstr ""
+
+#: assets/src/admin/email-templates.js:211
+#: build/admin/index.js:17
+msgid "Type any of these, braces included, in a subject or text. They are replaced when the email is sent. Anything else in braces is left as written."
+msgstr ""
+
+#: assets/src/admin/email-templates.js:232
+#: build/admin/index.js:17
+msgid "The answer to one custom field, as shown for each field on the Form tab, such as {field:company}"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:39
+#: build/admin/index.js:15
+msgid "Paragraph"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:40
+#: build/admin/index.js:15
+msgid "Dropdown"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:41
+#: build/admin/index.js:15
+msgid "Multiple choice"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:42
+#: build/admin/index.js:15
+msgid "Checkbox"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:43
+#: build/admin/index.js:15
+msgid "Number"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:110
+#: build/admin/index.js:13
+msgid "Custom fields"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:113
+#: build/admin/index.js:13
+msgid "Ask visitors for anything else, after their name and email. Answers are saved with the booking, shown on its details, and listed in your new-booking email."
+msgstr ""
+
+#: assets/src/admin/form-fields.js:163
+#: build/admin/index.js:13
+msgid "Add field"
+msgstr ""
+
+#. translators: %d: most custom fields allowed.
+#: assets/src/admin/form-fields.js:170
+#: build/admin/index.js:14
+#, js-format
+msgid "A form can have up to %d custom fields."
+msgstr ""
+
+#: assets/src/admin/form-fields.js:211
+#: build/admin/index.js:14
+msgid "(no label yet)"
+msgstr ""
+
+#. translators: 1: position of the field, 2: its label.
+#: assets/src/admin/form-fields.js:222
+#: build/admin/index.js:15
+#, js-format
+msgid "Field %1$d: %2$s"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:240
+#: build/admin/index.js:15
+msgid "Label"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:249
+#: build/admin/index.js:15
+msgid "Type"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:261
+#: build/admin/index.js:15
+msgid "Options"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:264
+#: build/admin/index.js:15
+msgid "One per line."
+msgstr ""
+
+#: assets/src/admin/form-fields.js:278
+#: build/admin/index.js:15
+msgid "Help text"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:281
+#: build/admin/index.js:15
+msgid "Optional. Shown under the field."
+msgstr ""
+
+#: assets/src/admin/form-fields.js:292
+#: assets/src/admin/form-tab.js:20
+#: build/admin/index.js:15
+#: build/admin/index.js:22
+msgid "Required"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:295
+#: build/admin/index.js:15
+msgid "Visitors must tick it to book."
+msgstr ""
+
+#: assets/src/admin/form-fields.js:299
+#: build/admin/index.js:15
+msgid "Visitors must answer to book."
+msgstr ""
+
+#. translators: %s: placeholder such as {field:company}.
+#: assets/src/admin/form-fields.js:312
+#: build/admin/index.js:16
+#, js-format
+msgid "In emails, %s is replaced with the answer."
+msgstr ""
+
+#: assets/src/admin/form-fields.js:318
+#: build/admin/index.js:16
+msgid "Its email placeholder is made from the label when you save."
+msgstr ""
+
+#: assets/src/admin/form-fields.js:327
+#: build/admin/index.js:16
+msgid "Delete this field? Answers already given stay on their bookings."
+msgstr ""
+
+#: assets/src/admin/form-fields.js:338
+#: build/admin/index.js:16
+msgid "Delete field"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:346
+#: build/admin/index.js:16
+msgid "Keep it"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:359
+#: build/admin/index.js:16
+msgid "Move up"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:370
+#: build/admin/index.js:16
+msgid "Move down"
+msgstr ""
+
+#: assets/src/admin/form-fields.js:380
+#: build/admin/index.js:16
+msgid "Delete"
+msgstr ""
+
+#: assets/src/admin/form-tab.js:19
+#: build/admin/index.js:22
+msgid "Optional"
+msgstr ""
+
+#: assets/src/admin/form-tab.js:49
+#: build/admin/index.js:22
+msgid "Visitors always give their name and email."
+msgstr ""
+
+#: assets/src/admin/form-tab.js:58
+#: build/admin/index.js:22
+msgid "A box for anything the visitor wants you to know."
+msgstr ""
+
+#: assets/src/admin/form-tab.js:66
+#: build/admin/index.js:22
+msgid "Ask for privacy consent"
+msgstr ""
+
+#: assets/src/admin/form-tab.js:72
+#: build/admin/index.js:22
+msgid "Visitors must tick a box agreeing to your privacy policy before they can book. The time they agreed is saved with the booking."
+msgstr ""
+
+#: assets/src/admin/form-tab.js:84
+#: build/admin/index.js:22
+msgid "Your site has no privacy policy page, so the checkbox can’t link to one. <a>Choose a privacy policy page</a>."
+msgstr ""
+
+#: assets/src/admin/form-tab.js:91
+#: build/admin/index.js:22
+msgid "Your site has no privacy policy page, so the checkbox can’t link to one."
+msgstr ""
+
+#: assets/src/admin/general-tab.js:64
+#: build/admin/index.js:20
+msgid "Shown to visitors above the booking calendar."
+msgstr ""
+
+#: assets/src/admin/general-tab.js:78
+#: build/admin/index.js:20
+msgid "Optional. Shown under the name, as plain text."
+msgstr ""
+
+#: assets/src/admin/general-tab.js:83
+#: build/admin/index.js:20
+msgid "Description"
+msgstr ""
+
+#: assets/src/admin/general-tab.js:92
+#: build/admin/index.js:20
+msgid "Your weekly hours are in this timezone. Visitors see times in their own."
+msgstr ""
+
+#: assets/src/admin/general-tab.js:97
+#: build/admin/index.js:20
+msgid "Timezone"
+msgstr ""
+
+#: assets/src/admin/general-tab.js:107
+#: build/admin/index.js:20
+msgid "How long each appointment is."
+msgstr ""
+
+#: assets/src/admin/general-tab.js:115
+#: build/admin/index.js:20
+msgid "Slot length (minutes)"
+msgstr ""
+
+#: assets/src/admin/general-tab.js:123
+#: build/admin/index.js:20
+msgid "A break after each slot."
+msgstr ""
+
+#: assets/src/admin/general-tab.js:128
+#: build/admin/index.js:20
+msgid "Buffer (minutes)"
+msgstr ""
+
+#: assets/src/admin/general-tab.js:136
+#: build/admin/index.js:20
+msgid "More than 1 for group sessions or classes."
+msgstr ""
+
+#: assets/src/admin/general-tab.js:152
+#: build/admin/index.js:20
+msgid "Require login to book"
+msgstr ""
+
+#: assets/src/admin/general-tab.js:155
+#: build/admin/index.js:20
+msgid "Anyone can see the times, but only logged-in visitors can book. Their name and email come from their account."
+msgstr ""
+
+#: assets/src/admin/general-tab.js:187
+#: build/admin/index.js:16
+msgid "After booking"
+msgstr ""
+
+#: assets/src/admin/general-tab.js:192
+#: build/admin/index.js:16
+msgid "Show confirmation"
+msgstr ""
+
+#: assets/src/admin/general-tab.js:196
+#: build/admin/index.js:16
+msgid "Show confirmation with my message"
+msgstr ""
+
+#: assets/src/admin/general-tab.js:203
+#: build/admin/index.js:16
+msgid "Go to a page"
+msgstr ""
+
+#: assets/src/admin/general-tab.js:214
+#: build/admin/index.js:16
+msgid "Plain text, up to 1,000 characters. Web addresses become links. Placeholders: {name}, {booking_id}, {calendar}, {date}, {time}, {status}. The date and time are written out in the visitor’s timezone, as in the confirmation."
+msgstr ""
+
+#: assets/src/admin/general-tab.js:219
+#: build/admin/index.js:16
+msgid "Your message"
+msgstr ""
+
+#: assets/src/admin/general-tab.js:233
+#: build/admin/index.js:16
+msgid "Visitors see the confirmation for 3 seconds, then go here. Starts with https:// or http://. Placeholders: {booking_id}, {calendar}, {date} (YYYY-MM-DD), {time} (24-hour HH:MM), {status} (confirmed or pending); the date and time are in this calendar’s timezone. No personal details are added to the address."
+msgstr ""
+
+#: assets/src/admin/general-tab.js:239
+#: build/admin/index.js:16
+msgid "Page address"
+msgstr ""
+
+#: assets/src/admin/notifications-tab.js:38
+#: build/admin/index.js:22
+msgid "Send new-booking emails to"
+msgstr ""
+
+#: assets/src/admin/notifications-tab.js:45
+#: build/admin/index.js:22
+msgid "One email address per line, up to 10. Leave empty to send none. Visitors always get their own confirmation."
+msgstr ""
+
+#: assets/src/admin/notifications-tab.js:62
+#: build/admin/index.js:22
+msgid "Sends the visitor’s confirmation email for a sample booking tomorrow, with its calendar file, marked [Test]. It uses the saved settings, so save first to test your changes. No booking is made."
+msgstr ""
+
+#: assets/src/admin/notifications-tab.js:70
+#: build/admin/index.js:22
+msgid "Change who booking emails come from"
+msgstr ""
+
+#. translators: %s: which range, such as "Monday, range 2".
+#: assets/src/admin/range-row.js:28
+#: build/admin/index.js:2
+#, js-format
+msgid "%s, from"
+msgstr ""
+
+#. translators: %s: which range, such as "Monday, range 2".
+#: assets/src/admin/range-row.js:42
+#: build/admin/index.js:3
+#, js-format
+msgid "%s, to"
+msgstr ""
+
+#. translators: %s: which range, such as "Monday, range 2".
+#: assets/src/admin/range-row.js:55
+#: build/admin/index.js:4
+#, js-format
+msgid "Remove %s"
+msgstr ""
+
+#. translators: %d: hours before the appointment.
+#: assets/src/admin/reminder-fields.js:28
+#: build/admin/index.js:18
+#, js-format
+msgid "Visitors get the global reminder, %d hour before the appointment."
+msgid_plural "Visitors get the global reminder, %d hours before the appointment."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/reminder-fields.js:36
+#: build/admin/index.js:18
+msgid "Reminders are off in Settings, so visitors get none."
+msgstr ""
+
+#: assets/src/admin/reminder-fields.js:83
+#: build/admin/index.js:18
+msgid "Use this calendar’s own reminders"
+msgstr ""
+
+#: assets/src/admin/reminder-fields.js:90
+#: build/admin/index.js:18
+msgid "Each reminder is emailed to the visitor at its time before the appointment. One whose time had already passed when the booking was made is skipped."
+msgstr ""
+
+#: assets/src/admin/reminder-fields.js:106
+#: build/admin/index.js:18
+msgid "Change the global reminder"
+msgstr ""
+
+#. translators: %d: reminder number, starting at 1.
+#: assets/src/admin/reminder-fields.js:132
+#: build/admin/index.js:19
+#, js-format
+msgid "Reminder %d"
+msgstr ""
+
+#: assets/src/admin/reminder-fields.js:153
+#: assets/src/admin/rules-tab.js:60
+#: build/admin/index.js:19
+#: build/admin/index.js:22
+msgid "Unit"
+msgstr ""
+
+#: assets/src/admin/reminder-fields.js:159
+#: build/admin/index.js:19
+msgid "minutes before"
+msgstr ""
+
+#: assets/src/admin/reminder-fields.js:166
+#: build/admin/index.js:19
+msgid "hours before"
+msgstr ""
+
+#: assets/src/admin/reminder-fields.js:173
+#: build/admin/index.js:19
+msgid "days before"
+msgstr ""
+
+#. translators: %d: reminder number, starting at 1.
+#: assets/src/admin/reminder-fields.js:193
+#: build/admin/index.js:20
+#, js-format
+msgid "Remove reminder %d"
+msgstr ""
+
+#: assets/src/admin/reminder-fields.js:226
+#: build/admin/index.js:20
+msgid "Add reminder"
+msgstr ""
+
+#: assets/src/admin/report-fields.js:25
+#: build/admin/index.js:20
+msgid "Send report"
+msgstr ""
+
+#: assets/src/admin/report-fields.js:28
+#: build/admin/index.js:20
+msgid "A summary of new bookings, cancellations and appointments, with what’s coming up, emailed to the people above and the site admin at 08:00 in this calendar’s timezone. A daily report leaves out the day ahead while the daily agenda is on. Reports with nothing to report are skipped."
+msgstr ""
+
+#: assets/src/admin/report-fields.js:55
+#: build/admin/index.js:20
+msgid "Also send to site admin"
+msgstr ""
+
+#: assets/src/admin/report-fields.js:61
+#: build/admin/index.js:20
+msgid "While the site-wide roll-up is on (Settings), the site admin gets the roll-up instead of this report. Tick this to send them both."
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:43
+#: build/admin/index.js:22
+msgid "Minimum notice"
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:51
+#: build/admin/index.js:22
+msgid "Amount"
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:66
+#: build/admin/index.js:22
+msgid "minutes"
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:70
+#: build/admin/index.js:22
+msgid "hours"
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:74
+#: build/admin/index.js:22
+msgid "days"
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:82
+#: build/admin/index.js:22
+msgid "Visitors can’t book a time that starts sooner than this."
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:95
+#: build/admin/index.js:22
+msgid "Booking window (days)"
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:98
+#: build/admin/index.js:22
+msgid "How far ahead visitors can book. The booking calendar shows no months past this."
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:115
+#: build/admin/index.js:22
+msgid "Max bookings per day"
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:118
+#: build/admin/index.js:22
+msgid "Once a day has this many bookings, its other times show as full. Leave empty for no limit."
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:131
+#: build/admin/index.js:22
+msgid "Visitors can cancel online"
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:137
+#: build/admin/index.js:22
+msgid "From the link in their confirmation email. You can always cancel a booking yourself."
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:158
+#: build/admin/index.js:22
+msgid "Cancellation cutoff (hours)"
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:164
+#: build/admin/index.js:22
+msgid "Visitors can’t cancel online once a booking is this close. 0 lets them cancel until it starts."
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:178
+#: build/admin/index.js:22
+msgid "Require approval"
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:181
+#: build/admin/index.js:22
+msgid "Visitors’ bookings wait for you to approve or reject them on the Bookings screen. The time is held meanwhile, and the visitor is emailed either way. Bookings you add yourself are confirmed straight away."
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:194
+#: build/admin/index.js:22
+msgid "Allow visitor reschedule"
+msgstr ""
+
+#: assets/src/admin/rules-tab.js:197
+#: build/admin/index.js:22
+msgid "Visitors can move their booking to another time from the link in their emails, until the cancellation cutoff. You can always reschedule a booking yourself."
+msgstr ""
+
+#: assets/src/admin/tabs.js:23
+#: build/admin/index.js:20
+msgid "General"
+msgstr ""
+
+#: assets/src/admin/tabs.js:40
+#: build/admin/index.js:20
+msgid "Availability"
+msgstr ""
+
+#: assets/src/admin/tabs.js:46
+#: build/admin/index.js:22
+msgid "Rules"
+msgstr ""
+
+#: assets/src/admin/tabs.js:60
+#: build/admin/index.js:22
+msgid "Form"
+msgstr ""
+
+#: assets/src/admin/tabs.js:66
+#: build/admin/index.js:22
+msgid "Notifications"
+msgstr ""
+
+#: assets/src/admin/test-email.js:21
+#: build/admin/index.js:20
+#: build/settings/index.js:1
+msgid "The test email could not be sent. Reload the page and try again."
+msgstr ""
+
+#: assets/src/admin/test-email.js:76
+#: build/admin/index.js:20
+#: build/settings/index.js:1
+msgid "Send a test email to"
+msgstr ""
+
+#: assets/src/admin/test-email.js:99
+#: build/admin/index.js:20
+#: build/settings/index.js:1
+msgid "Send test email"
+msgstr ""
+
+#: assets/src/block/index.js:65
+#: build/block/index.js:13
+msgid "Booking calendar"
+msgstr ""
+
+#: assets/src/block/index.js:74
+#: build/block/index.js:13
+msgid "First calendar"
+msgstr ""
+
+#: assets/src/block/index.js:88
+#: build/block/index.js:13
+msgid "First day of the week"
+msgstr ""
+
+#. translators: %s: weekday name, such as Monday.
+#: assets/src/block/index.js:95
+#: build/block/index.js:14
+#, js-format
+msgid "Site setting (%s)"
+msgstr ""
+
+#: assets/src/block/index.js:110
+#: build/block/index.js:14
+msgid "Color"
+msgstr ""
+
+#: assets/src/block/index.js:113
+#: build/block/index.js:14
+msgid "Accent"
+msgstr ""
+
+#: assets/src/block/index.js:133
+#: build/block/index.js:14
+msgid "This calendar no longer exists. Choose another in the block settings."
+msgstr ""
+
+#: assets/src/block/index.js:137
+#: build/block/index.js:14
+msgid "Add a calendar under Yangra Scheduling → Calendars first."
+msgstr ""
+
+#. translators: %s: link to the booking.
+#: assets/src/booking/add-to-calendar.js:129
+#: build/block/index.js:2
+#: build/booking/index.js:2
+#: build/manage/index.js:2
+#, js-format
+msgid "To view or cancel your booking, visit: %s"
+msgstr ""
+
+#: assets/src/booking/add-to-calendar.js:169
+#: assets/src/booking/api.js:54
+#: assets/src/manage/manage.js:67
+#: assets/src/manage/reschedule.js:34
+#: build/block/index.js:2
+#: build/block/index.js:13
+#: build/booking/index.js:2
+#: build/booking/index.js:13
+#: build/manage/index.js:2
+#: build/manage/index.js:14
+#: build/manage/index.js:15
+msgid "Could not reach the server. Please check your connection and try again."
+msgstr ""
+
+#: assets/src/booking/add-to-calendar.js:180
+#: assets/src/booking/api.js:66
+#: assets/src/manage/manage.js:79
+#: assets/src/manage/reschedule.js:46
+#: build/block/index.js:2
+#: build/block/index.js:13
+#: build/booking/index.js:2
+#: build/booking/index.js:13
+#: build/manage/index.js:2
+#: build/manage/index.js:14
+#: build/manage/index.js:15
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: assets/src/booking/add-to-calendar.js:231
+#: assets/src/booking/after-booking.js:70
+#: assets/src/booking/widget.js:1284
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:2
+#: build/manage/index.js:13
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: assets/src/booking/add-to-calendar.js:250
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:2
+msgid "Download calendar file (.ics)"
+msgstr ""
+
+#: assets/src/booking/add-to-calendar.js:262
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:2
+msgid "Downloading…"
+msgstr ""
+
+#: assets/src/booking/add-to-calendar.js:268
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:2
+msgid "Calendar file downloaded."
+msgstr ""
+
+#: assets/src/booking/add-to-calendar.js:293
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:2
+msgid "Add to your calendar"
+msgstr ""
+
+#: assets/src/booking/add-to-calendar.js:301
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:2
+msgid "Google Calendar"
+msgstr ""
+
+#: assets/src/booking/add-to-calendar.js:305
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:2
+msgid "Outlook.com"
+msgstr ""
+
+#. translators: %d: number of seats left in a time slot.
+#: assets/src/booking/seats.js:21
+#: build/block/index.js:9
+#: build/booking/index.js:9
+#: build/manage/index.js:9
+#, js-format
+msgid "%d seat left"
+msgid_plural "%d seats left"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/booking/widget.js:72
+#: build/block/index.js:2
+#: build/booking/index.js:2
+#: build/manage/index.js:2
+msgid "Sorry, this time was just booked."
+msgstr ""
+
+#. translators: 1: date, 2: start time, 3: end time, 4: calendar name.
+#: assets/src/booking/widget.js:305
+#: build/block/index.js:3
+#: build/booking/index.js:3
+#: build/manage/index.js:3
+#, js-format
+msgid "%1$s · %2$s–%3$s · %4$s"
+msgstr ""
+
+#. translators: %s: a date, such as Tuesday, December 1.
+#: assets/src/booking/widget.js:504
+#: build/block/index.js:4
+#: build/booking/index.js:4
+#: build/manage/index.js:4
+#, js-format
+msgid "Showing %s, the next date with available times."
+msgstr ""
+
+#. translators: %s: timezone name, such as Asia/Kathmandu.
+#: assets/src/booking/widget.js:550
+#: build/block/index.js:5
+#: build/booking/index.js:5
+#: build/manage/index.js:5
+#, js-format
+msgid "Times now shown in %s"
+msgstr ""
+
+#: assets/src/booking/widget.js:757
+#: build/block/index.js:5
+#: build/booking/index.js:5
+#: build/manage/index.js:5
+msgid "Previous month"
+msgstr ""
+
+#: assets/src/booking/widget.js:783
+#: build/block/index.js:5
+#: build/booking/index.js:5
+#: build/manage/index.js:5
+msgid "Next month"
+msgstr ""
+
+#: assets/src/booking/widget.js:819
+#: build/block/index.js:9
+#: build/booking/index.js:9
+#: build/manage/index.js:9
+msgid "Times shown in"
+msgstr ""
+
+#. translators: %s: timezone name, such as Asia/Kathmandu.
+#: assets/src/booking/widget.js:850
+#: build/block/index.js:10
+#: build/booking/index.js:10
+#: build/manage/index.js:10
+#, js-format
+msgid "Times shown in %s"
+msgstr ""
+
+#: assets/src/booking/widget.js:870
+#: build/block/index.js:5
+#: build/booking/index.js:5
+#: build/manage/index.js:5
+msgid "Pick a day to see available times."
+msgstr ""
+
+#. translators: %s: month and year, such as December 2026.
+#: assets/src/booking/widget.js:950
+#: build/block/index.js:6
+#: build/booking/index.js:6
+#: build/manage/index.js:6
+#, js-format
+msgid "No times available in %s."
+msgstr ""
+
+#. translators: %d: number of days, the calendar's booking window.
+#: assets/src/booking/widget.js:960
+#: build/block/index.js:7
+#: build/booking/index.js:7
+#: build/manage/index.js:7
+#, js-format
+msgid "No times available in the next %d days."
+msgstr ""
+
+#. translators: %s: month and year, such as December 2026.
+#: assets/src/booking/widget.js:968
+#: build/block/index.js:8
+#: build/booking/index.js:8
+#: build/manage/index.js:8
+#, js-format
+msgid "No times available in %s or later."
+msgstr ""
+
+#: assets/src/booking/widget.js:984
+#: build/block/index.js:8
+#: build/booking/index.js:8
+#: build/manage/index.js:8
+msgid "Looking for the next available date…"
+msgstr ""
+
+#: assets/src/booking/widget.js:998
+#: build/block/index.js:8
+#: build/booking/index.js:8
+#: build/manage/index.js:8
+msgid "Jump to next available"
+msgstr ""
+
+#: assets/src/booking/widget.js:1046
+#: assets/src/booking/widget.js:1100
+#: build/block/index.js:10
+#: build/booking/index.js:10
+#: build/manage/index.js:10
+msgid "(optional)"
+msgstr ""
+
+#: assets/src/booking/widget.js:1065
+#: build/block/index.js:10
+#: build/booking/index.js:10
+#: build/manage/index.js:10
+msgid "Your name and email come from your account."
+msgstr ""
+
+#: assets/src/booking/widget.js:1187
+#: build/block/index.js:10
+#: build/booking/index.js:10
+#: build/manage/index.js:10
+msgid "Choose…"
+msgstr ""
+
+#: assets/src/booking/widget.js:1246
+#: build/block/index.js:11
+#: build/booking/index.js:11
+#: build/manage/index.js:11
+msgid "You need to log in to book this calendar."
+msgstr ""
+
+#: assets/src/booking/widget.js:1255
+#: build/block/index.js:11
+#: build/booking/index.js:11
+#: build/manage/index.js:11
+msgid "Log in to book"
+msgstr ""
+
+#. translators: %s: "privacy policy", linked to the site's privacy policy page.
+#: assets/src/booking/widget.js:1270
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:13
+#, js-format
+msgid "I agree to the %s."
+msgstr ""
+
+#: assets/src/booking/widget.js:1280
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:13
+msgid "privacy policy"
+msgstr ""
+
+#: assets/src/booking/widget.js:1290
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:13
+msgid "I agree to my details being stored to manage this booking."
+msgstr ""
+
+#: assets/src/booking/widget.js:1336
+#: build/block/index.js:10
+#: build/booking/index.js:10
+#: build/manage/index.js:10
+msgid "Moving your booking…"
+msgstr ""
+
+#. translators: %s: the new date and time, such as "Tue, Nov 3 · 9:00 AM–9:30 AM · Consultation".
+#: assets/src/booking/widget.js:1380
+#: build/block/index.js:11
+#: build/booking/index.js:11
+#: build/manage/index.js:11
+#, js-format
+msgid "New time: %s"
+msgstr ""
+
+#: assets/src/booking/widget.js:1397
+#: assets/src/booking/widget.js:1628
+#: build/block/index.js:11
+#: build/booking/index.js:11
+#: build/manage/index.js:11
+msgid "Pick another time"
+msgstr ""
+
+#: assets/src/booking/widget.js:1423
+#: build/block/index.js:11
+#: build/booking/index.js:11
+#: build/manage/index.js:11
+msgid "Moving…"
+msgstr ""
+
+#: assets/src/booking/widget.js:1424
+#: build/block/index.js:11
+#: build/booking/index.js:11
+#: build/manage/index.js:11
+msgid "Move to this time"
+msgstr ""
+
+#: assets/src/booking/widget.js:1445
+#: assets/src/booking/widget.js:1676
+#: build/block/index.js:11
+#: build/block/index.js:13
+#: build/booking/index.js:11
+#: build/booking/index.js:13
+#: build/manage/index.js:11
+#: build/manage/index.js:13
+msgid "Back"
+msgstr ""
+
+#: assets/src/booking/widget.js:1459
+#: build/block/index.js:10
+#: build/booking/index.js:10
+#: build/manage/index.js:10
+msgid "Please complete the challenge below."
+msgstr ""
+
+#: assets/src/booking/widget.js:1472
+#: assets/src/booking/widget.js:1656
+#: build/block/index.js:10
+#: build/block/index.js:13
+#: build/booking/index.js:10
+#: build/booking/index.js:13
+#: build/manage/index.js:10
+#: build/manage/index.js:13
+msgid "Booking…"
+msgstr ""
+
+#: assets/src/booking/widget.js:1496
+#: build/block/index.js:10
+#: build/booking/index.js:10
+#: build/manage/index.js:10
+msgid "Your booking request is sent and awaiting approval."
+msgstr ""
+
+#: assets/src/booking/widget.js:1505
+#: assets/src/booking/widget.js:1717
+#: build/block/index.js:10
+#: build/block/index.js:13
+#: build/booking/index.js:10
+#: build/booking/index.js:13
+#: build/manage/index.js:10
+#: build/manage/index.js:13
+msgid "Taking you to the next step…"
+msgstr ""
+
+#: assets/src/booking/widget.js:1580
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:13
+msgid "Leave this field empty"
+msgstr ""
+
+#: assets/src/booking/widget.js:1657
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:13
+msgid "Book"
+msgstr ""
+
+#: assets/src/booking/widget.js:1690
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:13
+msgid "Request sent!"
+msgstr ""
+
+#: assets/src/booking/widget.js:1691
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:13
+msgid "You’re booked!"
+msgstr ""
+
+#: assets/src/booking/widget.js:1702
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:13
+msgid "Your booking is awaiting approval. We’ll hold this time for you and email you once it’s confirmed."
+msgstr ""
+
+#: assets/src/booking/widget.js:1722
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:13
+msgid "Continue now"
+msgstr ""
+
+#: assets/src/booking/widget.js:1745
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:13
+msgid "View or cancel this request"
+msgstr ""
+
+#: assets/src/booking/widget.js:1749
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:13
+msgid "View or cancel this booking"
+msgstr ""
+
+#: assets/src/booking/widget.js:1755
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:13
+msgid "We’ve also emailed you this link."
+msgstr ""
+
+#: assets/src/booking/widget.js:1763
+#: build/block/index.js:13
+#: build/booking/index.js:13
+#: build/manage/index.js:13
+msgid "Book another time"
+msgstr ""
+
+#. translators: %s: field label.
+#: assets/src/bookings/add-booking.js:32
+#: build/bookings/index.js:2
+#, js-format
+msgid "%s (optional)"
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:96
+#: assets/src/bookings/reschedule.js:75
+#: build/bookings/index.js:2
+#: build/bookings/index.js:4
+msgid "The times could not be loaded."
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:120
+#: build/bookings/index.js:2
+msgid "Choose a time."
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:148
+#: build/bookings/index.js:2
+msgid "The booking could not be added."
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:158
+#: build/bookings/index.js:3
+msgid "There are no calendars yet. Add one before adding bookings."
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:170
+#: assets/src/bookings/booking-detail.js:117
+#: build/bookings/index.js:2
+#: build/bookings/index.js:5
+msgid "← All bookings"
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:173
+#: assets/src/bookings/add-booking.js:298
+#: assets/src/bookings/screen-header.js:54
+#: build/bookings/index.js:2
+#: build/bookings/index.js:3
+#: build/bookings/index.js:5
+msgid "Add booking"
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:175
+#: build/bookings/index.js:2
+msgid "Book a time for someone who contacted you by phone or email. They get the usual confirmation email, and your recipients are notified."
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:187
+#: assets/src/bookings/booking-detail.js:154
+#: assets/src/bookings/booking-list.js:365
+#: build/bookings/index.js:2
+#: build/bookings/index.js:5
+#: build/bookings/index.js:12
+msgid "When"
+msgstr ""
+
+#. translators: %s: timezone name.
+#: assets/src/bookings/add-booking.js:210
+#: assets/src/bookings/reschedule.js:171
+#: build/bookings/index.js:3
+#: build/bookings/index.js:5
+#, js-format
+msgid "Dates and times are in %s."
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:218
+#: assets/src/bookings/reschedule.js:179
+#: build/bookings/index.js:3
+#: build/bookings/index.js:5
+msgid "Ignore minimum notice and booking window"
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:222
+#: assets/src/bookings/reschedule.js:183
+#: build/bookings/index.js:3
+#: build/bookings/index.js:5
+msgid "Offers times visitors can’t book yet or any more. Full times are never offered."
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:246
+#: build/bookings/index.js:3
+msgid "Who"
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:351
+#: assets/src/bookings/reschedule.js:119
+#: build/bookings/index.js:3
+#: build/bookings/index.js:4
+msgid "No open times on this date. Try another date, or ignore the minimum notice and booking window."
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:363
+#: assets/src/reports/app.js:507
+#: build/bookings/index.js:3
+#: build/reports/index.js:9
+msgid "Time"
+msgstr ""
+
+#: assets/src/bookings/add-booking.js:369
+#: assets/src/bookings/reschedule.js:134
+#: build/bookings/index.js:3
+#: build/bookings/index.js:4
+msgid "Choose a time"
+msgstr ""
+
+#. translators: 1: time range, 2: number of seats.
+#: assets/src/bookings/add-booking.js:377
+#: build/bookings/index.js:4
+#, js-format
+msgid "%1$s (%2$d seat left)"
+msgid_plural "%1$s (%2$d seats left)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/bookings/approval-actions.js:38
+#: build/bookings/index.js:4
+msgid "This booking is waiting for your approval. Its time is held until you decide, and the visitor is emailed either way."
+msgstr ""
+
+#: assets/src/bookings/approval-actions.js:47
+#: build/bookings/index.js:4
+msgid "Confirm rejection"
+msgstr ""
+
+#: assets/src/bookings/approval-actions.js:53
+#: build/bookings/index.js:4
+msgid "Reject this booking? The time is freed and the visitor is told their request was declined."
+msgstr ""
+
+#: assets/src/bookings/approval-actions.js:69
+#: build/bookings/index.js:4
+msgid "Booking rejected. The visitor is being emailed."
+msgstr ""
+
+#: assets/src/bookings/approval-actions.js:76
+#: build/bookings/index.js:4
+msgid "Yes, reject booking"
+msgstr ""
+
+#: assets/src/bookings/approval-actions.js:84
+#: build/bookings/index.js:4
+msgid "Keep it pending"
+msgstr ""
+
+#: assets/src/bookings/approval-actions.js:99
+#: build/bookings/index.js:4
+msgid "Booking approved. The visitor is being emailed their confirmation."
+msgstr ""
+
+#: assets/src/bookings/approval-actions.js:106
+#: build/bookings/index.js:4
+msgid "Approve"
+msgstr ""
+
+#: assets/src/bookings/approval-actions.js:115
+#: build/bookings/index.js:4
+msgid "Reject"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:38
+#: build/bookings/index.js:5
+msgid "Booking added. The confirmation email is on its way."
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:58
+#: build/bookings/index.js:5
+msgid "This booking could not be loaded."
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:86
+#: build/bookings/index.js:5
+msgid "That didn’t work. Please try again."
+msgstr ""
+
+#. translators: 1: date and time, 2: timezone name.
+#: assets/src/bookings/booking-detail.js:165
+#: build/bookings/index.js:6
+#, js-format
+msgid "The visitor booked it as %1$s (%2$s)."
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:184
+#: assets/src/bookings/booking-list.js:464
+#: build/bookings/index.js:6
+#: build/bookings/index.js:13
+msgid "(deleted)"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:217
+#: build/bookings/index.js:6
+msgid "Account"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:229
+#: build/bookings/index.js:6
+msgid "Privacy consent"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:237
+#: build/bookings/index.js:6
+msgid "Booked"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:242
+#: build/bookings/index.js:6
+msgid "Cancellation reason"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:263
+#: build/bookings/index.js:6
+msgid "Actions"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:281
+#: build/bookings/index.js:6
+msgid "The request email is on its way, with a new manage link."
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:285
+#: build/bookings/index.js:6
+msgid "The confirmation email is on its way, with a new manage link."
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:293
+#: build/bookings/index.js:6
+msgid "Resend request email"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:297
+#: build/bookings/index.js:6
+msgid "Resend confirmation"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:304
+#: build/bookings/index.js:6
+msgid "Emails the visitor that their request is received and awaiting approval, with a new link to view or cancel it. The link in their earlier emails stops working."
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:308
+#: build/bookings/index.js:6
+msgid "Emails the visitor their confirmation again, with a new link to view or cancel. The link in their earlier emails stops working."
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:319
+#: build/bookings/index.js:6
+msgid "Confirm cancellation"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:325
+#: build/bookings/index.js:6
+msgid "Cancel this booking? The time is freed, and the visitor and your recipients are emailed."
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:332
+#: assets/src/bookings/bulk-cancel.js:118
+#: build/bookings/index.js:6
+#: build/bookings/index.js:8
+msgid "Reason (optional)"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:336
+#: build/bookings/index.js:6
+msgid "Added to the cancellation emails, so the visitor sees it."
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:355
+#: build/bookings/index.js:6
+msgid "Booking cancelled. The visitor and your recipients are being emailed."
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:363
+#: assets/src/manage/manage.js:298
+#: build/bookings/index.js:6
+#: build/manage/index.js:15
+msgid "Yes, cancel booking"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:374
+#: assets/src/manage/manage.js:312
+#: build/bookings/index.js:6
+#: build/manage/index.js:15
+msgid "Keep booking"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:388
+#: assets/src/manage/manage.js:334
+#: build/bookings/index.js:6
+#: build/manage/index.js:15
+msgid "Cancel booking"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:444
+#: build/bookings/index.js:6
+msgid "Note saved."
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:453
+#: build/bookings/index.js:6
+msgid "The note could not be saved."
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:466
+#: assets/src/bookings/booking-detail.js:469
+#: build/bookings/index.js:6
+msgid "Internal note"
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:471
+#: build/bookings/index.js:6
+msgid "Only staff see this. It is never emailed."
+msgstr ""
+
+#: assets/src/bookings/booking-detail.js:490
+#: build/bookings/index.js:6
+msgid "Save note"
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:82
+#: assets/src/bookings/day-view.js:77
+#: build/bookings/index.js:9
+#: build/bookings/index.js:17
+msgid "The bookings could not be loaded."
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:177
+#: assets/src/reports/app.js:427
+#: build/bookings/index.js:9
+#: build/reports/index.js:9
+msgid "From"
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:185
+#: assets/src/reports/app.js:435
+#: build/bookings/index.js:9
+#: build/reports/index.js:9
+msgid "To"
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:193
+#: build/bookings/index.js:9
+msgid "Name or email"
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:198
+#: build/bookings/index.js:9
+msgid "Filter"
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:205
+#: build/bookings/index.js:9
+msgid "Reset"
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:215
+#: build/bookings/index.js:9
+msgid "Dates and times are in each calendar’s timezone."
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:296
+#: build/bookings/index.js:12
+msgid "No upcoming bookings. To see past ones, clear the From date."
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:300
+#: build/bookings/index.js:12
+msgid "No bookings match these filters."
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:322
+#: build/bookings/index.js:12
+msgid "Select all bookings on this page that can be cancelled"
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:379
+#: build/bookings/index.js:12
+msgid "Sort latest first."
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:383
+#: build/bookings/index.js:12
+msgid "Sort soonest first."
+msgstr ""
+
+#. translators: 1: visitor's name, 2: date, 3: time.
+#: assets/src/bookings/booking-list.js:414
+#: build/bookings/index.js:13
+#, js-format
+msgid "Select %1$s, %2$s %3$s"
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:425
+#: build/bookings/index.js:13
+msgid "Only bookings that are confirmed or awaiting approval, and haven’t started, can be cancelled here."
+msgstr ""
+
+#. translators: %d: number of bookings.
+#: assets/src/bookings/booking-list.js:502
+#: assets/src/bookings/day-view.js:251
+#: build/bookings/index.js:14
+#: build/bookings/index.js:19
+#, js-format
+msgid "%d booking"
+msgid_plural "%d bookings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/bookings/booking-list.js:519
+#: build/bookings/index.js:14
+msgid "Previous"
+msgstr ""
+
+#. translators: 1: current page, 2: number of pages.
+#: assets/src/bookings/booking-list.js:524
+#: build/bookings/index.js:15
+#, js-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: assets/src/bookings/booking-list.js:535
+#: build/bookings/index.js:15
+msgid "Next"
+msgstr ""
+
+#: assets/src/bookings/bulk-cancel.js:53
+#: build/bookings/index.js:8
+msgid "The bookings could not be cancelled. Reload the page and try again."
+msgstr ""
+
+#: assets/src/bookings/bulk-cancel.js:66
+#: build/bookings/index.js:6
+msgid "Selected bookings"
+msgstr ""
+
+#. translators: %d: number of bookings.
+#: assets/src/bookings/bulk-cancel.js:71
+#: build/bookings/index.js:7
+#, js-format
+msgid "%d selected"
+msgid_plural "%d selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/bookings/bulk-cancel.js:86
+#: build/bookings/index.js:7
+msgid "Cancel selected"
+msgstr ""
+
+#: assets/src/bookings/bulk-cancel.js:89
+#: build/bookings/index.js:7
+msgid "Clear"
+msgstr ""
+
+#. translators: %d: number of bookings.
+#: assets/src/bookings/bulk-cancel.js:96
+#: build/bookings/index.js:8
+#, js-format
+msgid "Cancel %d booking?"
+msgid_plural "Cancel %d bookings?"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/bookings/bulk-cancel.js:111
+#: build/bookings/index.js:8
+msgid "Each one is cancelled as if you cancelled it on its own: the time is freed, and the visitor and your recipients are emailed. Bookings that have started or were cancelled in the meantime are left as they are."
+msgstr ""
+
+#: assets/src/bookings/bulk-cancel.js:119
+#: build/bookings/index.js:8
+msgid "Added to every cancellation email, so the visitors see it."
+msgstr ""
+
+#. translators: %d: number of bookings.
+#: assets/src/bookings/bulk-cancel.js:145
+#: build/bookings/index.js:9
+#, js-format
+msgid "Yes, cancel %d booking"
+msgid_plural "Yes, cancel %d bookings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/bookings/bulk-cancel.js:160
+#: build/bookings/index.js:9
+msgid "Keep bookings"
+msgstr ""
+
+#. translators: %d: number of bookings.
+#: assets/src/bookings/bulk.js:89
+#: build/bookings/index.js:10
+#, js-format
+msgid "Cancelled %d booking. The visitor and your recipients are being emailed."
+msgid_plural "Cancelled %d bookings. The visitors and your recipients are being emailed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: visitor's name, 2: date, 3: why it wasn't cancelled, such as "already started".
+#: assets/src/bookings/bulk.js:108
+#: build/bookings/index.js:11
+#, js-format
+msgid "%1$s, %2$s (%3$s)"
+msgstr ""
+
+#. translators: 1: bookings cancelled, 2: bookings chosen, 3: bookings not cancelled, 4: list of them with why.
+#: assets/src/bookings/bulk.js:120
+#: build/bookings/index.js:12
+#, js-format
+msgid "Cancelled %1$d of %2$d. %3$d couldn’t be cancelled: %4$s."
+msgid_plural "Cancelled %1$d of %2$d. %3$d couldn’t be cancelled: %4$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: time range, 2: visitor name, 3: status, 4: calendar name.
+#: assets/src/bookings/day-grid.js:121
+#: build/bookings/index.js:16
+#, js-format
+msgid "%1$s, %2$s, %3$s, %4$s"
+msgstr ""
+
+#. translators: 1: time range, 2: visitor name, 3: status.
+#: assets/src/bookings/day-grid.js:129
+#: build/bookings/index.js:17
+#, js-format
+msgid "%1$s, %2$s, %3$s"
+msgstr ""
+
+#: assets/src/bookings/day-view.js:102
+#: build/bookings/index.js:17
+msgid "There are no calendars yet, so there are no bookings to show."
+msgstr ""
+
+#: assets/src/bookings/day-view.js:141
+#: assets/src/bookings/screen-header.js:27
+#: assets/src/reports/app.js:41
+#: build/bookings/index.js:5
+#: build/bookings/index.js:17
+#: build/reports/index.js:7
+msgid "Day"
+msgstr ""
+
+#: assets/src/bookings/day-view.js:155
+#: assets/src/reports/app.js:42
+#: build/bookings/index.js:17
+#: build/reports/index.js:7
+msgid "‹ Previous day"
+msgstr ""
+
+#: assets/src/bookings/day-view.js:163
+#: assets/src/bookings/day-view.js:189
+#: assets/src/reports/app.js:43
+#: build/bookings/index.js:17
+#: build/reports/index.js:7
+msgid "Today"
+msgstr ""
+
+#: assets/src/bookings/day-view.js:172
+#: assets/src/reports/app.js:44
+#: build/bookings/index.js:17
+#: build/reports/index.js:7
+msgid "Next day ›"
+msgstr ""
+
+#: assets/src/bookings/day-view.js:177
+#: build/bookings/index.js:17
+msgid "Hide cancelled"
+msgstr ""
+
+#. translators: %s: timezone name, such as Asia/Kathmandu.
+#: assets/src/bookings/day-view.js:196
+#: build/bookings/index.js:18
+#, js-format
+msgid "Times are in the calendar’s timezone (%s)."
+msgstr ""
+
+#: assets/src/bookings/day-view.js:239
+#: build/bookings/index.js:18
+msgid "No bookings on this day."
+msgstr ""
+
+#: assets/src/bookings/reschedule.js:101
+#: assets/src/bookings/reschedule.js:151
+#: assets/src/manage/reschedule.js:173
+#: build/bookings/index.js:4
+#: build/manage/index.js:15
+msgid "Reschedule"
+msgstr ""
+
+#: assets/src/bookings/reschedule.js:130
+#: build/bookings/index.js:4
+msgid "New time"
+msgstr ""
+
+#: assets/src/bookings/reschedule.js:155
+#: build/bookings/index.js:4
+msgid "Move this request to another time on the same calendar. It stays awaiting your approval. The visitor and your recipients are emailed, and the visitor gets a new manage link."
+msgstr ""
+
+#: assets/src/bookings/reschedule.js:159
+#: build/bookings/index.js:4
+msgid "Move this booking to another time on the same calendar. The visitor and your recipients are emailed, and the visitor gets a new manage link."
+msgstr ""
+
+#: assets/src/bookings/reschedule.js:200
+#: build/bookings/index.js:5
+msgid "Booking moved. The visitor and your recipients are being emailed."
+msgstr ""
+
+#: assets/src/bookings/reschedule.js:208
+#: build/bookings/index.js:5
+msgid "Move booking"
+msgstr ""
+
+#: assets/src/bookings/reschedule.js:216
+#: assets/src/manage/reschedule.js:97
+#: build/bookings/index.js:5
+#: build/manage/index.js:15
+msgid "Keep the current time"
+msgstr ""
+
+#: assets/src/bookings/screen-header.js:22
+#: build/bookings/index.js:5
+msgid "List"
+msgstr ""
+
+#: assets/src/bookings/screen-header.js:29
+#: build/bookings/index.js:5
+msgid "← Back to the day"
+msgstr ""
+
+#: assets/src/bookings/screen-header.js:58
+#: build/bookings/index.js:5
+msgid "Bookings view"
+msgstr ""
+
+#: assets/src/bookings/status-badge.js:22
+#: assets/src/bookings/statuses.js:29
+#: assets/src/reports/sections.js:85
+#: build/bookings/index.js:5
+#: build/bookings/index.js:9
+#: build/reports/index.js:1
+#: build/reports/index.js:5
+msgid "Rejected"
+msgstr ""
+
+#: assets/src/bookings/status-options.js:21
+#: build/bookings/index.js:9
+msgid "Any status"
+msgstr ""
+
+#. translators: 1: date, 2: start time, 3: end time.
+#: assets/src/manage/manage.js:40
+#: build/manage/index.js:14
+#, js-format
+msgid "%1$s · %2$s–%3$s"
+msgstr ""
+
+#. translators: %s: site name.
+#: assets/src/manage/manage.js:135
+#: build/manage/index.js:16
+#, js-format
+msgid "Back to %s"
+msgstr ""
+
+#. translators: 1: timezone, 2: the booking's date and time in the calendar's timezone.
+#: assets/src/manage/manage.js:146
+#: build/manage/index.js:15
+#, js-format
+msgid "Times shown in %1$s. In the calendar’s timezone: %2$s."
+msgstr ""
+
+#: assets/src/manage/manage.js:200
+#: assets/src/manage/manage.js:297
+#: build/manage/index.js:15
+msgid "Cancelling…"
+msgstr ""
+
+#: assets/src/manage/manage.js:211
+#: build/manage/index.js:15
+msgid "Your booking is cancelled."
+msgstr ""
+
+#: assets/src/manage/manage.js:280
+#: build/manage/index.js:15
+msgid "Cancel this booking? This can’t be undone."
+msgstr ""
+
+#: assets/src/manage/manage.js:341
+#: build/manage/index.js:15
+msgid "Your booking is cancelled"
+msgstr ""
+
+#: assets/src/manage/manage.js:346
+#: build/manage/index.js:15
+msgid "This booking was cancelled"
+msgstr ""
+
+#: assets/src/manage/manage.js:349
+#: build/manage/index.js:15
+msgid "Your booking request"
+msgstr ""
+
+#: assets/src/manage/manage.js:351
+#: build/manage/index.js:15
+msgid "This booking request was declined"
+msgstr ""
+
+#: assets/src/manage/manage.js:386
+#: build/manage/index.js:15
+msgid "This booking is awaiting approval. Its time is held for you, and we’ll email you once it’s confirmed."
+msgstr ""
+
+#: assets/src/manage/manage.js:395
+#: build/manage/index.js:15
+msgid "The time is free again. We’ve emailed you a confirmation."
+msgstr ""
+
+#: assets/src/manage/manage.js:422
+#: build/manage/index.js:15
+msgid "We couldn’t open this booking"
+msgstr ""
+
+#: assets/src/manage/manage.js:444
+#: build/manage/index.js:16
+msgid "This link is incomplete. Open the whole link from your confirmation email."
+msgstr ""
+
+#: assets/src/manage/offer.js:38
+#: build/manage/index.js:15
+msgid "Your request has moved to the new time. It’s still awaiting approval. We’ve emailed you the details, with a new link to this page: links in earlier emails no longer work."
+msgstr ""
+
+#: assets/src/manage/offer.js:42
+#: build/manage/index.js:15
+msgid "Your booking has moved to the new time. We’ve emailed you the details, with a new link to this page: links in earlier emails no longer work."
+msgstr ""
+
+#: assets/src/manage/reschedule.js:84
+#: build/manage/index.js:15
+msgid "Pick a new time"
+msgstr ""
+
+#: assets/src/manage/reschedule.js:116
+#: build/manage/index.js:15
+msgid "Your booking has moved."
+msgstr ""
+
+#: assets/src/reports/app.js:45
+#: build/reports/index.js:7
+msgid "Today, so far"
+msgstr ""
+
+#: assets/src/reports/app.js:48
+#: build/reports/index.js:7
+msgid "Week"
+msgstr ""
+
+#: assets/src/reports/app.js:49
+#: build/reports/index.js:7
+msgid "‹ Previous week"
+msgstr ""
+
+#: assets/src/reports/app.js:50
+#: build/reports/index.js:7
+msgid "This week"
+msgstr ""
+
+#: assets/src/reports/app.js:51
+#: build/reports/index.js:7
+msgid "Next week ›"
+msgstr ""
+
+#: assets/src/reports/app.js:52
+#: build/reports/index.js:7
+msgid "This week, so far"
+msgstr ""
+
+#: assets/src/reports/app.js:55
+#: build/reports/index.js:7
+msgid "Month"
+msgstr ""
+
+#: assets/src/reports/app.js:56
+#: build/reports/index.js:7
+msgid "‹ Previous month"
+msgstr ""
+
+#: assets/src/reports/app.js:57
+#: build/reports/index.js:7
+msgid "This month"
+msgstr ""
+
+#: assets/src/reports/app.js:58
+#: build/reports/index.js:7
+msgid "Next month ›"
+msgstr ""
+
+#: assets/src/reports/app.js:59
+#: build/reports/index.js:7
+msgid "This month, so far"
+msgstr ""
+
+#: assets/src/reports/app.js:62
+#: build/reports/index.js:7
+msgid "Custom range"
+msgstr ""
+
+#: assets/src/reports/app.js:63
+#: build/reports/index.js:7
+msgid "‹ Previous range"
+msgstr ""
+
+#: assets/src/reports/app.js:65
+#: build/reports/index.js:7
+msgid "Next range ›"
+msgstr ""
+
+#: assets/src/reports/app.js:126
+#: build/reports/index.js:7
+msgid "The report could not be loaded."
+msgstr ""
+
+#: assets/src/reports/app.js:162
+#: build/reports/index.js:7
+msgid "There are no calendars yet, so there is nothing to report."
+msgstr ""
+
+#. translators: 1: calendar name, 2: timezone name, such as Asia/Kathmandu.
+#: assets/src/reports/app.js:267
+#: build/reports/index.js:8
+#, js-format
+msgid "%1$s. Dates are in the calendar’s timezone (%2$s)."
+msgstr ""
+
+#. translators: %s: timezone name, such as Asia/Kathmandu.
+#: assets/src/reports/app.js:276
+#: build/reports/index.js:9
+#, js-format
+msgid "All calendars. Dates are in the site’s timezone (%s)."
+msgstr ""
+
+#: assets/src/reports/app.js:286
+#: build/reports/index.js:9
+msgid "New activity"
+msgstr ""
+
+#: assets/src/reports/app.js:289
+#: assets/src/reports/sections.js:81
+#: build/reports/index.js:5
+#: build/reports/index.js:9
+msgid "New bookings"
+msgstr ""
+
+#: assets/src/reports/app.js:293
+#: assets/src/reports/sections.js:82
+#: build/reports/index.js:5
+#: build/reports/index.js:9
+msgid "Cancellations"
+msgstr ""
+
+#: assets/src/reports/app.js:297
+#: build/reports/index.js:9
+msgid "Cancel rate"
+msgstr ""
+
+#: assets/src/reports/app.js:305
+#: build/reports/index.js:9
+msgid "Bookings made and cancelled this week, whenever their appointments are."
+msgstr ""
+
+#: assets/src/reports/app.js:309
+#: build/reports/index.js:9
+msgid "Bookings made and cancelled in this period, whenever their appointments are."
+msgstr ""
+
+#: assets/src/reports/app.js:317
+#: assets/src/reports/sections.js:83
+#: build/reports/index.js:5
+#: build/reports/index.js:9
+msgid "Appointments held"
+msgstr ""
+
+#: assets/src/reports/app.js:326
+#: build/reports/index.js:9
+msgid "Appointments this week that weren’t cancelled or rejected."
+msgstr ""
+
+#: assets/src/reports/app.js:330
+#: build/reports/index.js:9
+msgid "Appointments in this period that weren’t cancelled or rejected."
+msgstr ""
+
+#: assets/src/reports/app.js:406
+#: build/reports/index.js:9
+msgid "Period"
+msgstr ""
+
+#: assets/src/reports/app.js:445
+#: build/reports/index.js:9
+msgid "Show"
+msgstr ""
+
+#: assets/src/reports/app.js:486
+#: assets/src/reports/sections.js:237
+#: build/reports/index.js:6
+#: build/reports/index.js:9
+msgid "Coming up"
+msgstr ""
+
+#: assets/src/reports/app.js:493
+#: build/reports/index.js:9
+msgid "Nothing booked for the week after."
+msgstr ""
+
+#: assets/src/reports/app.js:497
+#: build/reports/index.js:9
+msgid "Nothing booked yet."
+msgstr ""
+
+#: assets/src/reports/sections.js:20
+#: build/reports/index.js:1
+msgid "Compared with the day before"
+msgstr ""
+
+#: assets/src/reports/sections.js:22
+#: build/reports/index.js:1
+msgid "Compared with the month before"
+msgstr ""
+
+#: assets/src/reports/sections.js:24
+#: build/reports/index.js:1
+msgid "Compared with the same number of days before"
+msgstr ""
+
+#: assets/src/reports/sections.js:29
+#: build/reports/index.js:1
+msgid "Compared with the week before"
+msgstr ""
+
+#: assets/src/reports/sections.js:45
+#: build/reports/index.js:1
+msgid "No change"
+msgstr ""
+
+#. translators: %d: how many more than the period before.
+#: assets/src/reports/sections.js:48
+#: build/reports/index.js:3
+#, js-format
+msgid "%d more"
+msgstr ""
+
+#. translators: %d: how many fewer than the period before.
+#: assets/src/reports/sections.js:51
+#: build/reports/index.js:5
+#, js-format
+msgid "%d fewer"
+msgstr ""
+
+#: assets/src/reports/sections.js:84
+#: build/reports/index.js:5
+msgid "Approved"
+msgstr ""
+
+#: assets/src/reports/sections.js:86
+#: build/reports/index.js:5
+msgid "Rescheduled"
+msgstr ""
+
+#: assets/src/reports/sections.js:110
+#: build/reports/index.js:5
+msgid "This period"
+msgstr ""
+
+#: assets/src/reports/sections.js:113
+#: build/reports/index.js:5
+msgid "Before"
+msgstr ""
+
+#: assets/src/reports/sections.js:116
+#: build/reports/index.js:5
+msgid "Change"
+msgstr ""
+
+#. translators: %d: bookings awaiting approval now.
+#: assets/src/reports/sections.js:137
+#: build/reports/index.js:6
+#, js-format
+msgid "%d awaiting approval now — review"
+msgstr ""
+
+#: assets/src/reports/sections.js:150
+#: build/reports/index.js:6
+msgid "Who cancelled"
+msgstr ""
+
+#: assets/src/reports/sections.js:154
+#: build/reports/index.js:6
+msgid "Visitors"
+msgstr ""
+
+#: assets/src/reports/sections.js:159
+#: build/reports/index.js:6
+msgid "You"
+msgstr ""
+
+#: assets/src/reports/sections.js:165
+#: build/reports/index.js:6
+msgid "Not recorded"
+msgstr ""
+
+#: assets/src/reports/sections.js:177
+#: build/reports/index.js:6
+msgid "Your latest reasons"
+msgstr ""
+
+#: assets/src/reports/sections.js:199
+#: build/reports/index.js:6
+msgid "Busiest times"
+msgstr ""
+
+#: assets/src/reports/sections.js:201
+#: build/reports/index.js:6
+msgid "Days"
+msgstr ""
+
+#: assets/src/reports/sections.js:205
+#: build/reports/index.js:6
+msgid "Start times"
+msgstr ""
+
+#: assets/src/reports/sections.js:209
+#: build/reports/index.js:6
+msgid "Among the appointments held."
+msgstr ""
+
+#: assets/src/reports/sections.js:220
+#: build/reports/index.js:6
+msgid "By calendar"
+msgstr ""
+
+#: assets/src/reports/sections.js:228
+#: build/reports/index.js:6
+msgid "New"
+msgstr ""
+
+#: assets/src/reports/sections.js:234
+#: build/reports/index.js:6
+msgid "Held"
+msgstr ""
+
+#: assets/src/settings/index.js:17
+#: build/settings/index.js:1
+msgid "Sends the visitor’s confirmation email of your first calendar for a sample booking tomorrow, with its calendar file, marked [Test]. It comes from the saved sender, so save first to test a new one. No booking is made."
+msgstr ""
+
+#: assets/src/block/block.json
+#: build/block/block.json
+msgctxt "block title"
+msgid "Yangra Booking Calendar"
+msgstr ""
+
+#: assets/src/block/block.json
+#: build/block/block.json
+msgctxt "block description"
+msgid "Let visitors pick a time and book it."
+msgstr ""
+
+#: assets/src/block/block.json
+#: build/block/block.json
+msgctxt "block keyword"
+msgid "booking"
+msgstr ""
+
+#: assets/src/block/block.json
+#: build/block/block.json
+msgctxt "block keyword"
+msgid "appointment"
+msgstr ""
+
+#: assets/src/block/block.json
+#: build/block/block.json
+msgctxt "block keyword"
+msgid "schedule"
+msgstr ""
+
+#: assets/src/block/block.json
+#: build/block/block.json
+msgctxt "block keyword"
+msgid "calendar"
+msgstr ""

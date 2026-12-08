@@ -1,0 +1,70 @@
+// The custom field builder on the Form tab.
+
+$error: #cc1818;
+
+.yangra-custom-fields {
+	max-width: 640px;
+	margin-top: 32px;
+	padding-top: 16px;
+	border-top: 1px solid #dcdcde;
+
+	h3 {
+		margin-top: 0;
+	}
+
+	&__list {
+		margin: 16px 0;
+		padding: 0;
+		list-style: none;
+	}
+}
+
+.yangra-custom-field {
+	display: grid;
+	gap: 16px;
+	margin-bottom: 16px;
+	padding: 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 2px;
+	background: #fff;
+
+	&.has-error {
+		border-color: $error;
+	}
+
+	h4 {
+		margin: 0;
+	}
+
+	.description {
+		margin: 0;
+	}
+
+	&__actions,
+	&__confirm {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 8px;
+	}
+
+	&__confirm p {
+		flex-basis: 100%;
+		margin: 0;
+	}
+}
+
+// The same error marks as the editor's own fields.
+.yangra-custom-fields {
+
+	.has-error .components-text-control__input,
+	.has-error .components-textarea-control__input,
+	.has-error .components-select-control__input {
+		border-color: $error;
+	}
+
+	.has-error .components-base-control__help {
+		color: $error;
+	}
+}
+

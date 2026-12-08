@@ -1,0 +1,294 @@
+// Calendars admin screen.
+// Uses WordPress admin colors and @wordpress/components defaults.
+
+@use "custom-fields";
+@use "email-templates";
+@use "reminders";
+@use "test-email";
+
+$error: #cc1818;
+
+.yangra-calendar-list {
+	max-width: 960px;
+	margin-top: 16px;
+}
+
+// A shortcode with its Copy button. Wraps under the code on narrow screens.
+.yangra-copy-shortcode {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+
+	code {
+		user-select: all;
+	}
+}
+
+.yangra-add-calendar {
+	max-width: 400px;
+	margin-top: 32px;
+
+	.components-base-control {
+		margin-bottom: 12px;
+	}
+}
+
+.yangra-editor {
+	max-width: 960px;
+
+	&__embed {
+
+		code {
+			user-select: all;
+		}
+
+		details {
+			margin-bottom: 16px;
+		}
+
+		summary {
+			cursor: pointer;
+		}
+
+		dl {
+			max-width: 720px;
+		}
+
+		dd {
+			margin: 4px 0 12px 16px;
+		}
+	}
+
+	&__id {
+		margin-left: 16px;
+		color: #646970;
+	}
+
+	&__tabs .components-tab-panel__tabs {
+		border-bottom: 1px solid #dcdcde;
+	}
+
+	// Color only: TabPanel draws its active underline with ::after.
+	&__tabs .components-tab-panel__tabs-item.has-error {
+		color: $error;
+		font-weight: 600;
+	}
+
+	&__panel {
+		padding: 24px 0;
+	}
+
+	&__actions {
+		display: flex;
+		gap: 12px;
+		align-items: center;
+		padding-top: 16px;
+		border-top: 1px solid #dcdcde;
+	}
+
+	&__unsaved {
+		color: #646970;
+	}
+}
+
+.yangra-fields {
+	display: grid;
+	gap: 20px;
+	max-width: 640px;
+
+	&__row {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+		gap: 16px;
+		align-items: start;
+	}
+
+	.has-error .components-text-control__input,
+	.has-error .components-textarea-control__input,
+	.has-error .components-combobox-control__suggestions-container {
+		border-color: $error;
+	}
+
+	.has-error .components-base-control__help,
+	.has-error &__help {
+		color: $error;
+	}
+
+	// A fieldset that reads like one WordPress control: label above, help below.
+	fieldset {
+		margin: 0;
+		padding: 0;
+		border: 0;
+		min-width: 0;
+	}
+
+	&__legend {
+		margin-bottom: 8px;
+		padding: 0;
+		font-size: 11px;
+		font-weight: 500;
+		line-height: 1.4;
+		text-transform: uppercase;
+	}
+
+	&__inline {
+		display: grid;
+		grid-template-columns: minmax(80px, 120px) minmax(120px, 160px);
+		gap: 8px;
+	}
+
+	&__help {
+		margin: 8px 0 0;
+		font-size: 12px;
+		font-style: normal;
+		color: #757575;
+	}
+
+	.has-error .components-select-control__input {
+		border-color: $error;
+	}
+}
+
+.yangra-hours {
+	max-width: 720px;
+}
+
+.yangra-day {
+	display: grid;
+	grid-template-columns: 140px 1fr;
+	gap: 12px;
+	margin: 0;
+	padding: 16px 0;
+	border-top: 1px solid #f0f0f1;
+
+	&__name {
+		float: left; // Lets the legend sit in the grid's first column.
+		padding: 10px 0 0;
+		font-weight: 600;
+	}
+
+	&__ranges {
+		display: grid;
+		gap: 8px;
+		justify-items: start;
+	}
+
+	&__closed {
+		padding-top: 10px;
+		color: #646970;
+	}
+
+	&.has-error .components-text-control__input {
+		border-color: $error;
+	}
+
+	@media (max-width: 600px) {
+		grid-template-columns: 1fr;
+	}
+}
+
+.yangra-range {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.yangra-error {
+	margin: 0;
+	color: $error;
+}
+
+.yangra-overrides {
+	display: grid;
+	gap: 12px;
+	justify-items: start;
+	max-width: 720px;
+	margin-top: 32px;
+	padding-top: 8px;
+	border-top: 1px solid #dcdcde;
+
+	> * {
+		margin: 0;
+	}
+
+	.components-notice {
+		justify-self: stretch;
+	}
+
+	&__bookings {
+		margin: 4px 0 4px 20px;
+		list-style: disc;
+	}
+
+	&__empty {
+		color: #646970;
+	}
+
+	&__list {
+		justify-self: stretch;
+		border-top: 1px solid #f0f0f1;
+	}
+
+	&__item {
+		display: grid;
+		grid-template-columns: minmax(200px, 1fr) minmax(160px, 1fr) auto;
+		gap: 12px;
+		align-items: center;
+		margin: 0;
+		padding: 4px 0;
+		border-bottom: 1px solid #f0f0f1;
+
+		@media (max-width: 600px) {
+			grid-template-columns: 1fr;
+			gap: 4px;
+			padding: 12px 0;
+		}
+	}
+
+	&__date {
+		font-weight: 600;
+	}
+
+	&__hours.is-closed {
+		color: #646970;
+	}
+
+	&__actions {
+		display: flex;
+		gap: 4px;
+	}
+}
+
+.yangra-override-form {
+	display: grid;
+	gap: 20px;
+	min-width: min(420px, 100%);
+
+	> .has-error .components-text-control__input {
+		border-color: $error;
+	}
+
+	> .has-error .components-base-control__help {
+		color: $error;
+	}
+
+	&__ranges {
+		display: grid;
+		gap: 8px;
+		justify-items: start;
+		margin: 0;
+		padding: 0;
+		border: 0;
+
+		&.has-error .components-text-control__input {
+			border-color: $error;
+		}
+	}
+
+	&__actions {
+		display: flex;
+		gap: 12px;
+	}
+}

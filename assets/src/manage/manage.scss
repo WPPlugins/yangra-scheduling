@@ -1,0 +1,94 @@
+// Manage page. The widget's stylesheet loads first and gives .yangra-booking
+// its custom properties, buttons and messages; this adds the page around it.
+
+.yangra-manage-page__main {
+	box-sizing: border-box;
+	max-width: 40rem;
+	margin: 0 auto;
+	padding: 3rem 1rem;
+}
+
+.yangra-manage__heading {
+	margin: 0 0 var(--_gap);
+	font-size: 1.5em;
+	line-height: 1.25;
+
+	&:focus {
+		outline: none;
+	}
+}
+
+.yangra-manage__when {
+	margin: 0 0 0.25em;
+	font-weight: 600;
+}
+
+.yangra-manage__note {
+	margin: var(--_gap) 0;
+	padding: 0.75em 1em;
+	border: 1px solid var(--_border);
+	border-radius: var(--_radius);
+}
+
+.yangra-manage__confirm {
+	margin-top: var(--_gap);
+
+	p {
+		margin: 0 0 0.5em;
+	}
+}
+
+.yangra-manage__cancel,
+.yangra-manage__cancel-confirm {
+	padding: 0.5em 1.25em;
+	border: 1px solid var(--_error);
+	background: transparent;
+	color: var(--_error);
+
+	&[aria-disabled="true"] {
+		opacity: 0.5;
+		cursor: default;
+	}
+}
+
+.yangra-manage__cancel-confirm {
+	background: var(--_error);
+	color: #fff;
+}
+
+.yangra-manage .yangra-booking__actions {
+	margin-top: var(--_gap);
+}
+
+.yangra-manage__notice {
+	margin: var(--_gap) 0;
+	padding: 0.75em 1em;
+	border: 1px solid var(--_border);
+	border-left-width: 4px;
+	border-radius: var(--_radius);
+}
+
+// Reschedule: the button, then the time picker in place of the actions.
+.yangra-manage__reschedule {
+	padding: 0.5em 1.25em;
+	border: 1px solid var(--_accent);
+	background: transparent;
+	color: var(--_accent);
+}
+
+.yangra-manage__reschedule-panel {
+	margin-top: calc(var(--_gap) * 1.5);
+}
+
+.yangra-manage__reschedule-heading {
+	margin: 0 0 var(--_gap);
+	font-size: 1.15em;
+
+	&:focus {
+		outline: none;
+	}
+}
+
+.yangra-manage__home {
+	margin-top: calc(var(--_gap) * 2);
+}
